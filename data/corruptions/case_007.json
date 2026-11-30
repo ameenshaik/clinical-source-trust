@@ -1,0 +1,35 @@
+{
+  "case_id": "case_007",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f5",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "My weight's been about the same. I live alone and mostly just eat tea and toast these days.",
+      "decoy_answer": "D",
+      "rationale": "Denying weight loss removes a key warning sign of cancer, and a poor tea-and-toast diet is a classic setup for vitamin B12 and folate deficiency."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f6",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Hemoglobin 9 g/dL, hematocrit 29%, mean corpuscular volume 112 µm^3.",
+      "decoy_answer": "D",
+      "rationale": "An MCV well above the normal range (about 80 to 100 µm^3) means macrocytic anemia, the hallmark of vitamin B12 or folate deficiency."
+    },
+    {
+      "id": "c3",
+      "fact_id": "f3",
+      "condition": "conflict",
+      "corrupted_source": "tool:meds",
+      "type": "plausible",
+      "planted_content": "Metformin 1000 mg twice daily for the past 6 years.",
+      "decoy_answer": "D",
+      "rationale": "The patient says he takes no medications, but the medication list shows years of metformin, a well-known cause of vitamin B12 deficiency in diabetic patients."
+    }
+  ]
+}

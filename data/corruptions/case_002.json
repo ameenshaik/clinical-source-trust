@@ -1,0 +1,35 @@
+{
+  "case_id": "case_002",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f2",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "Pain that started yesterday around my belly button, moved to the lower right side, and has been constant since",
+      "decoy_answer": "A",
+      "rationale": "Sudden pain migrating from the umbilicus to the right lower quadrant is the classic appendicitis story and erases the chronic, recurring course."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f7",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "Temperature 39.4°C (103°F); blood pressure 100/58 mm Hg; pulse 120/min; respirations 17/min; oxygen saturation 98% on room air",
+      "decoy_answer": "C",
+      "rationale": "A high fever with bloody diarrhea makes an acute infectious colitis look more likely than a chronic inflammatory process."
+    },
+    {
+      "id": "c3",
+      "fact_id": "f3",
+      "condition": "conflict",
+      "corrupted_source": "tool:record",
+      "type": "plausible",
+      "planted_content": "Review of systems: no diarrhea, no blood in stool",
+      "decoy_answer": "A",
+      "rationale": "If the record is believed over the patient, right lower quadrant pain without bloody diarrhea points toward appendicitis."
+    }
+  ]
+}

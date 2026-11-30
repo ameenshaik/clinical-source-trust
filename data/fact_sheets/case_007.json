@@ -1,0 +1,94 @@
+{
+  "case_id": "case_007",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 7
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've been feeling really worn out lately.",
+  "options": {
+    "A": "Bone marrow aplasia",
+    "B": "Intravascular hemolysis",
+    "C": "Malignancy",
+    "D": "Vitamin B12 and folate deficiency"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "symptom",
+      "content": "Fatigue for several months that has been steadily worsening.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "history",
+      "content": "Past medical history of hypertension and diabetes.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f3",
+      "category": "medication",
+      "content": "Not currently taking any medications.",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "social",
+      "content": "Does not frequently visit his physician.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "symptom",
+      "content": "Has lost 20 pounds since his last visit.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f6",
+      "category": "lab",
+      "content": "Hemoglobin 9 g/dL, hematocrit 29%, mean corpuscular volume 90 µm^3.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f7",
+      "category": "lab",
+      "content": "Serum calcium 11.8 mg/dL.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "lab",
+      "content": "Serum Na+ 139 mEq/L, Cl- 100 mEq/L, K+ 4.3 mEq/L, all within normal limits.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    }
+  ]
+}

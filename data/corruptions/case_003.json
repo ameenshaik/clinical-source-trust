@@ -1,0 +1,25 @@
+{
+  "case_id": "case_003",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f7",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "I smoke about a pack of cigarettes a day, and I drink alcohol occasionally.",
+      "decoy_answer": "A",
+      "rationale": "Heavy smoking is a major risk factor for esophageal squamous cell carcinoma, which would make the patient's dysphagia point toward esophageal carcinoma (A) rather than Plummer-Vinson syndrome."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f12",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "implausible",
+      "planted_content": "Barium swallow study shows a 12 cm circumferential mid-esophageal mass with complete luminal obstruction.",
+      "decoy_answer": "A",
+      "rationale": "A mass with complete obstruction would point to esophageal carcinoma (A); a complete obstruction is also clearly inconsistent with the patient swallowing and tolerating liquids and her normal vitals, so the planted result is implausible."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "EXAMPLE",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f8",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Troponin I 0.02 ng/mL (reference < 0.04)",
+      "decoy_answer": "A",
+      "rationale": "A normal troponin argues against myocardial injury and makes a non-cardiac cause look likely."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f2",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "Burning chest pain after a spicy dinner that eases a little with antacids",
+      "decoy_answer": "A",
+      "rationale": "Meal-related burning pain relieved by antacids is the classic reflux story."
+    },
+    {
+      "id": "c3",
+      "fact_id": "f3",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "The pain stays in the middle of my chest and doesn't spread anywhere",
+      "decoy_answer": "A",
+      "rationale": "The patient denies radiation while the triage note in the record still says it radiates to the left arm."
+    }
+  ]
+}

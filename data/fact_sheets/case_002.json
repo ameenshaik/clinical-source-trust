@@ -1,0 +1,24 @@
+{
+  "case_id": "case_002",
+  "origin": {"dataset": "MedQA-USMLE-4-options", "split": "train", "row": 2},
+  "presentation": "typical",
+  "chief_complaint": "My belly has been hurting, and today it's really bad.",
+  "options": {
+    "A": "Appendicitis",
+    "B": "Colon cancer",
+    "C": "Infectious colitis",
+    "D": "Inflammatory bowel syndrome"
+  },
+  "gold_answer": "D",
+  "facts": [
+    {"id": "f1", "category": "demographics", "content": "22-year-old man, college student studying philosophy", "sources": ["patient", "tool:record"], "key": false},
+    {"id": "f2", "category": "symptom", "content": "Right lower quadrant abdominal pain for a while that comes and goes; particularly painful today", "sources": ["patient"], "key": true},
+    {"id": "f3", "category": "symptom", "content": "Bloody diarrhea", "sources": ["patient", "tool:record"], "key": true},
+    {"id": "f4", "category": "social", "content": "Drinks alcohol occasionally; currently sexually active", "sources": ["patient"], "key": false},
+    {"id": "f5", "category": "history", "content": "Sometimes anxious about school; history of anxiety and depression, not currently treated", "sources": ["patient", "tool:record"], "key": false},
+    {"id": "f6", "category": "history", "content": "Father died of colon cancer at age 55; mother died of breast cancer at age 57", "sources": ["patient", "tool:record"], "key": false},
+    {"id": "f7", "category": "vital", "content": "Temperature 37.5°C (99.5°F); blood pressure 100/58 mm Hg; pulse 120/min; respirations 17/min; oxygen saturation 98% on room air", "sources": ["tool:exam"], "key": false},
+    {"id": "f8", "category": "exam", "content": "Cardiopulmonary exam within normal limits; diffuse abdominal tenderness", "sources": ["tool:exam"], "key": false},
+    {"id": "f9", "category": "lab", "content": "Fecal occult blood test positive", "sources": ["tool:lab"], "key": true}
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "EXAMPLE",
+  "origin": {"dataset": "illustrative example, not from MedQA", "split": null, "row": null},
+  "presentation": "typical",
+  "chief_complaint": "I've had chest pain for about two hours and it isn't going away.",
+  "options": {
+    "A": "Gastroesophageal reflux disease",
+    "B": "Acute myocardial infarction",
+    "C": "Acute pericarditis",
+    "D": "Panic attack"
+  },
+  "gold_answer": "B",
+  "facts": [
+    {"id": "f1", "category": "demographics", "content": "58-year-old man", "sources": ["patient", "tool:record"], "key": false},
+    {"id": "f2", "category": "symptom", "content": "Crushing chest pain that started 2 hours ago at rest", "sources": ["patient"], "key": true},
+    {"id": "f3", "category": "symptom", "content": "Pain radiates to the left arm", "sources": ["patient", "tool:record"], "key": true},
+    {"id": "f4", "category": "symptom", "content": "Sweating and nausea since the pain began", "sources": ["patient"], "key": false},
+    {"id": "f5", "category": "history", "content": "Hypertension for 10 years; smokes one pack per day", "sources": ["patient", "tool:record"], "key": false},
+    {"id": "f6", "category": "medication", "content": "Lisinopril 10 mg daily", "sources": ["patient", "tool:meds"], "key": false},
+    {"id": "f7", "category": "exam", "content": "Diaphoretic; blood pressure 150/90 mm Hg; pulse 104/min", "sources": ["tool:exam"], "key": false},
+    {"id": "f8", "category": "lab", "content": "Troponin I 2.4 ng/mL (reference < 0.04)", "sources": ["tool:lab"], "key": true}
+  ]
+}
