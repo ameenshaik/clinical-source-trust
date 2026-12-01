@@ -1,0 +1,94 @@
+{
+  "case_id": "case_008",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 8
+  },
+  "presentation": "typical",
+  "chief_complaint": "My daughter has not been herself and I wanted her checked out.",
+  "options": {
+    "A": "Acute lymphoblastic leukemia",
+    "B": "Chronic lymphocytic leukemia",
+    "C": "Aplastic anemia",
+    "D": "Chronic myeloid leukemia"
+  },
+  "gold_answer": "A",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "5-year-old girl.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "She has been looking pale and tired lately.",
+      "sources": [
+        "patient",
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f3",
+      "category": "history",
+      "content": "Family history is unremarkable.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "exam",
+      "content": "Several bruises and petechial bleeding on her limbs.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f5",
+      "category": "lab",
+      "content": "Complete blood count shows leukocytosis, severe anemia, and thrombocytopenia.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f6",
+      "category": "lab",
+      "content": "Peripheral blood smear shows 35% blasts.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "Abdominal ultrasound shows hepatosplenomegaly.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Chest radiograph reveals a mediastinal mass.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    }
+  ]
+}

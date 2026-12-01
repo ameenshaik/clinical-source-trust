@@ -3,3 +3,6 @@
 {"case_id": "case_005", "status": "rejected_by_llm", "reason": "Rule 4 fails: the key diagnostic finding is an MRI brain shown as an image, and the question does not describe its findings in text."}
 {"case_id": "case_006", "status": "failed", "reason": "reply was not valid JSON: Expecting ',' delimiter: line 1 column 3408 (char 3407)"}
 {"case_id": "case_007", "status": "drafted", "reason": "Conscious outpatient with a lab-driven picture: hypercalcemia (Ca 11.8) with normocytic anemia and weight loss points to malignancy, and a normal calcium would make a nutritional or marrow decoy more plausible."}
+{"case_id": "case_006", "status": "failed", "reason": "reply was not valid JSON: Expecting ',' delimiter: line 1 column 2617 (char 2616)"}
+{"case_id": "case_008", "status": "drafted", "reason": "A conscious 5-year-old with pallor, fatigue, bruising, and petechiae has text-described lab and exam findings (35% blasts, hepatosplenomegaly, mediastinal mass) that drive the diagnosis, and CML is a believable decoy."}
+{"case_id": "case_006", "status": "drafted", "reason": "Conscious patient with a clear history; the urinalysis pyuria and right flank findings drive the diagnosis, and the left-sided surgical history gives a believable decoy."}

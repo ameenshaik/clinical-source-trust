@@ -1,0 +1,25 @@
+{
+  "case_id": "case_008",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f2",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "She has been tired on and off for about a year, it came on slowly and comes and goes.",
+      "decoy_answer": "D",
+      "rationale": "A slow, months-long indolent course with splenomegaly and leukocytosis points toward chronic myeloid leukemia rather than an acute process."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f6",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Peripheral blood smear shows 3% blasts.",
+      "decoy_answer": "D",
+      "rationale": "A low blast percentage in the chronic phase, with leukocytosis, hepatosplenomegaly, and anemia, is characteristic of chronic myeloid leukemia (blasts below 10%)."
+    }
+  ]
+}

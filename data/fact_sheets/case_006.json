@@ -1,0 +1,93 @@
+{
+  "case_id": "case_006",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 6
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've been in a lot of pain and throwing up since this morning.",
+  "options": {
+    "A": "Ovarian torsion",
+    "B": "Gastroenteritis",
+    "C": "Pelvic inflammatory disease",
+    "D": "Pyelonephritis"
+  },
+  "gold_answer": "D",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "symptom",
+      "content": "Vomiting for 5 hours",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Pain is in the right flank",
+      "sources": [
+        "patient",
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "Fever and chills for the past 2 days",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "Ate egg salad at a barbecue 3 days ago",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "history",
+      "content": "Underwent surgery for left ovarian torsion one year ago",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "vital",
+      "content": "Temperature 38.9°C, pulse 101/min, blood pressure 118/76 mm Hg",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "lab",
+      "content": "Urine leukocyte esterase positive, WBC 80-85/hpf, nitrites negative",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Pelvic examination shows no abnormalities",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    }
+  ]
+}

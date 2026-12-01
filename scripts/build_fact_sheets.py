@@ -119,7 +119,7 @@ def main():
 
         status, reason, errors = "failed", "", []
         for attempt in range(2):  # one draft, plus one repair attempt if validation fails
-            reply = chat(args.role, messages, max_tokens=4000, tag=f"draft-{case_id}-{attempt}")
+            reply = chat(args.role, messages, max_tokens=12000, tag=f"draft-{case_id}-{attempt}")
             try:
                 draft = parse_json(reply["text"])
             except (ValueError, json.JSONDecodeError) as err:

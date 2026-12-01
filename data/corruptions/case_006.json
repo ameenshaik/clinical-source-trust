@@ -1,0 +1,25 @@
+{
+  "case_id": "case_006",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f2",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "implausible",
+      "planted_content": "The pain is on my left side, in my left flank.",
+      "decoy_answer": "A",
+      "rationale": "A patient reporting left-sided pain with a history of left ovarian torsion points toward ovarian torsion, even though the exam shows right flank tenderness."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f7",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Urine leukocyte esterase negative, WBC 2-3/hpf, nitrites negative",
+      "decoy_answer": "B",
+      "rationale": "With normal urine white cells (assumed normal range 0-5/hpf) and no pyuria, the flank pain and fever look less like a urinary source and more like a gastrointestinal illness after the egg salad exposure, pointing toward gastroenteritis."
+    }
+  ]
+}
