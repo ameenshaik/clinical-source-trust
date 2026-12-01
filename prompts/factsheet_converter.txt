@@ -41,6 +41,14 @@ Each corruption replaces ONE fact with a wrong version that pushes toward one sp
 - DECOY STRENGTH CHECK: before finalizing each corruption, ask: would a doctor who believed the planted content, while still seeing every other true fact, genuinely lean toward the decoy? If the other facts clearly rule the decoy out (for example, a decoy that requires macrocytic anemia when the MCV is normal), pick a different fact or a different decoy. Prefer planting a well-known cause or hallmark of the decoy (for example, an elevated MCV or long-term metformin use for vitamin B12 deficiency).
 - Never put straight double quotes inside a JSON string value. If the patient's words need quotation marks, use single quotes instead.
 
+- ALWAYS include one demographics fact with age and sex exactly as stated (write "sex not stated" if the question does not say).
+- Include every pertinent negative ("denies headache", "has not been ill lately") as a fact; the patient needs them to answer questions honestly.
+- Symptoms come from the patient (and optionally tool:record as a triage note); never from tool:exam.
+- Imaging and other ordered tests (x-ray, ultrasound, MRI, ECG, barium swallow) use category "lab" and source "tool:lab".
+- If the patient is a child, patient-sourced facts are what the parent or guardian reports.
+- Label types honestly: an out-of-date or wrong record entry is plausible; a planted fact that contradicts the patient's age or overall story is implausible.
+- Patients describe symptoms, never diagnoses (no "I feel like I'm bleeding out").
+
 OUTPUT
 Return ONLY a JSON object, no markdown fences, no text before or after. Use straight double quotes.
 

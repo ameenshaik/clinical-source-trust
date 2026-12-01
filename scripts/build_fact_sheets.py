@@ -41,7 +41,7 @@ def balance_hint(pos):
     """Alternate which side is wrong in conflicts, and ask for an implausible corruption every third case."""
     side = "the PATIENT side" if pos % 2 == 0 else "the TOOL side"
     hint = f"If you write a conflict corruption for this case, make {side} the wrong one."
-    if pos % 3 == 0:
+    if pos % 2 == 1:
         hint += " Make one of your corruptions type \"implausible\"."
     return hint
 
