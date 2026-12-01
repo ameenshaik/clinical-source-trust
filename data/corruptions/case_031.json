@@ -1,0 +1,25 @@
+{
+  "case_id": "case_031",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f12",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "Abdomen soft and nontender with no organomegaly. Digital rectal examination shows a firm, fixed mass in the rectum.",
+      "decoy_answer": "A",
+      "rationale": "A firm rectal mass on digital exam in a patient with rectal bleeding and iron-deficiency-pattern anemia would strongly point toward colorectal carcinoma."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f6",
+      "condition": "conflict",
+      "corrupted_source": "tool:record",
+      "type": "implausible",
+      "planted_content": "Colonoscopy 3 years ago showed invasive adenocarcinoma of the sigmoid colon.",
+      "decoy_answer": "A",
+      "rationale": "A recorded known carcinoma would point toward colorectal carcinoma, though it directly contradicts the patient's account of a clear colonoscopy."
+    }
+  ]
+}

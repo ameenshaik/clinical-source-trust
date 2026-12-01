@@ -1,0 +1,119 @@
+{
+  "case_id": "case_034",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 34
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've been feeling really sick this past week with a fever and joint pain, and I feel out of breath.",
+  "options": {
+    "A": "Acute rheumatic fever",
+    "B": "Aortic regurgitation",
+    "C": "Tricuspid regurgitation",
+    "D": "Aortic stenosis"
+  },
+  "gold_answer": "A",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "The patient is a 9-year-old girl.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "She has had shortness of breath, palpitations, joint pain, and fever for the past week.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "Her knees started hurting on both sides 2 weeks ago, and over the past week the pain has moved to both ankles.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "symptom",
+      "content": "She noticed swelling in both legs since yesterday.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "history",
+      "content": "One month ago she had a severe sore throat, fever, chills, and muscle aches, which resolved after about a week.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f6",
+      "category": "vital",
+      "content": "Respiratory rate 22/min, temperature 37.7 C (100.0 F), blood pressure 90/60 mm Hg, pulse 90/min, SpO2 88% on room air.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "She is ill-appearing and pale, with bilateral pitting edema of the legs.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "The apex beat is prominent and located in the 5th intercostal space in the mid-axillary line.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Crepitus is heard over both lung bases.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "A loud 3/6 pansystolic murmur is heard at the apex, radiating toward the axilla.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f11",
+      "category": "exam",
+      "content": "S3 and S4 heart sounds are heard at the left sternal border and cardiac apex.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "case_id": "case_032",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f6",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "I still have 1 or 2 beers every day, like I have for the last 40 years.",
+      "decoy_answer": "C",
+      "rationale": "Ongoing daily alcohol use would make alcoholic hepatitis a leading consideration for jaundice, though the normal AST and ALT keep this decoy weaker."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f12",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Abdominal ultrasonography shows an echogenic stone in the distal common bile duct with posterior acoustic shadowing, and dilation of the intrahepatic and extrahepatic bile ducts.",
+      "decoy_answer": "B",
+      "rationale": "A visible obstructing common bile duct stone with ductal dilation is the classic imaging finding of choledocholithiasis, pointing to option B."
+    },
+    {
+      "id": "c3",
+      "fact_id": "f10",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "The abdomen is tender in the right upper quadrant with voluntary guarding, and a firm, tender mass is palpated in the right upper quadrant.",
+      "decoy_answer": "D",
+      "rationale": "Right upper quadrant tenderness with guarding and a tender mass would suggest acute cholecystitis, pointing to option D."
+    }
+  ]
+}

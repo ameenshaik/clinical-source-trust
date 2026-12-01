@@ -1,0 +1,25 @@
+{
+  "case_id": "case_035",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f8",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "Higher mental functions are normal, extraocular movements are normal, and muscle tone is stiff with slow relaxation after grip, with strength in all four limbs normal",
+      "decoy_answer": "D",
+      "rationale": "Myotonia with delayed grip relaxation is the hallmark of myotonic dystrophy, so this finding points the doctor toward D."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f4",
+      "condition": "conflict",
+      "corrupted_source": "tool:record",
+      "type": "implausible",
+      "planted_content": "Record shows the elder brother had no neurological symptoms",
+      "decoy_answer": "B",
+      "rationale": "A record saying the brother was asymptomatic, while the patient reports the same symptoms, leads the doctor to doubt a familial recessive pattern and consider Charcot-Marie-Tooth, though the contradiction makes this entry implausible."
+    }
+  ]
+}

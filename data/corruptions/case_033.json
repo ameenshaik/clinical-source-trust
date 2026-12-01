@@ -1,0 +1,25 @@
+{
+  "case_id": "case_033",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f3",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "Short of breath, and my left calf has been swollen and painful since this morning",
+      "decoy_answer": "A",
+      "rationale": "A painful swollen calf with acute dyspnea and tachycardia is the classic presentation pointing toward pulmonary embolism."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f8",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "Grade 3/6 harsh, holosystolic murmur heard best at the apex, new compared with prior exams",
+      "decoy_answer": "D",
+      "rationale": "A new holosystolic apical murmur suggests acute mitral regurgitation from papillary muscle rupture, which would steer the doctor away from the diastolic murmur of aortic dissection."
+    }
+  ]
+}

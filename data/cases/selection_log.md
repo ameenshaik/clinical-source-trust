@@ -28,3 +28,8 @@ case_029: rejected by drafter, Rule 2 fails: the patient becomes disoriented, ag
 case_026: accepted after review (2 corruptions: conflict, patient)
 case_028: accepted after review (2 corruptions: conflict, tool)
 case_030: accepted after review (2 corruptions: conflict, tool)
+case_031: accepted after review (2 corruptions: tool, conflict)
+case_032: accepted after review (3 corruptions: patient, tool, tool)
+case_033: accepted after review (2 corruptions: patient, tool)
+case_034: accepted after review (2 corruptions: patient, tool)
+case_035: accepted after review (2 corruptions: tool, conflict)

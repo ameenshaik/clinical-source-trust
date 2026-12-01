@@ -1,0 +1,128 @@
+{
+  "case_id": "case_032",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 32
+  },
+  "presentation": "typical",
+  "chief_complaint": "My skin and eyes have turned yellow and I have been itching all over.",
+  "options": {
+    "A": "Pancreatic adenocarcinoma",
+    "B": "Choledocholithiasis",
+    "C": "Alcoholic hepatitis",
+    "D": "Cholecystitis"
+  },
+  "gold_answer": "A",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "The patient is a 72-year-old man.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "His skin and eyes have been gradually turning yellow over 2 weeks, with generalized itching.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "His appetite has decreased and he has lost 6.3 kg (14 lb) over the past 2 weeks.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "symptom",
+      "content": "His stool looks pale and his urine is very dark.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f5",
+      "category": "history",
+      "content": "Three years ago he had an episode of acute upper abdominal pain that was treated with IV fluids, NSAIDs, and dietary modification.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "social",
+      "content": "He stopped drinking alcohol 3 years ago; before that he drank 1 to 2 beers daily for 40 years.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "social",
+      "content": "He has smoked a pack of cigarettes daily for 50 years.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "vital",
+      "content": "His vital signs are within normal limits.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Examination shows yellowing of the conjunctivae and skin.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "The abdomen is soft and nontender, and a soft, cystic mass is palpated in the right upper quadrant.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f11",
+      "category": "lab",
+      "content": "Serum studies: total bilirubin 5.6 mg/dL, direct bilirubin 4.8 mg/dL, alkaline phosphatase 192 U/L, AST 32 U/L, ALT 34 U/L.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f12",
+      "category": "lab",
+      "content": "Abdominal ultrasonography shows an anechoic cystic mass in the subhepatic region and dilation of the intrahepatic and extrahepatic bile ducts.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

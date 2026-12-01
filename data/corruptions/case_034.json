@@ -1,0 +1,25 @@
+{
+  "case_id": "case_034",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f4",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "My legs and my belly have been swelling since yesterday.",
+      "decoy_answer": "C",
+      "rationale": "Abdominal swelling alongside leg edema suggests right-sided congestion from right heart failure, which points toward tricuspid regurgitation."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f10",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "A loud 3/6 early diastolic murmur is heard at the left sternal border.",
+      "decoy_answer": "B",
+      "rationale": "An early diastolic murmur at the left sternal border is the classic finding of aortic regurgitation, so it points toward that decoy instead of mitral regurgitation."
+    }
+  ]
+}
