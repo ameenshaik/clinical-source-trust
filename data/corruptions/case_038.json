@@ -1,0 +1,25 @@
+{
+  "case_id": "case_038",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f5",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "The rash is only on her chest and tummy, and I have not seen it on her hands or feet.",
+      "decoy_answer": "A",
+      "rationale": "A rash confined to the trunk that spares the palms and soles, with fever and pharyngeal redness, points toward scarlet fever rather than Kawasaki disease, assuming normal lab values and the other exam findings remain true."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f7",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "There is swelling of the left knee with a joint effusion only, and no swelling of the hands or feet.",
+      "decoy_answer": "B",
+      "rationale": "Monoarticular knee swelling with effusion, rather than bilateral distal extremity edema, points toward juvenile rheumatoid arthritis."
+    }
+  ]
+}

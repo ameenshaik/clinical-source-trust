@@ -1,0 +1,112 @@
+{
+  "case_id": "case_044",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 44
+  },
+  "presentation": "typical",
+  "chief_complaint": "My foot and toes have been hurting, and I don't know why.",
+  "options": {
+    "A": "Inflammation and damage to the plantar fascia",
+    "B": "Compression of the tibial nerve",
+    "C": "Intermetatarsal plantar nerve neuroma",
+    "D": "Damage to the trabeculae of the calcaneus"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "27-year-old female",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Pain in the foot and toes whenever she exerts herself or is at work",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f3",
+      "category": "social",
+      "content": "Works 60 hours per week as an executive at a medical device company",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "social",
+      "content": "Currently training for a marathon",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "history",
+      "content": "Past medical history of anxiety, constipation, and irritable bowel syndrome",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "medication",
+      "content": "Currently taking clonazepam, sodium docusate, and hyoscyamine",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "vital",
+      "content": "Temperature 99.5°F (37.5°C), blood pressure 100/60 mmHg, pulse 50/min, respirations 10/min, oxygen saturation 99% on room air",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Cardiac and pulmonary exams within normal limits",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Lower extremity strength 5/5 with 2+ reflexes",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "Palpation of the interdigital space between the third and fourth toes elicits pain and a clicking sound",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    }
+  ]
+}

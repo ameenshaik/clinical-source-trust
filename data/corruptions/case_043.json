@@ -1,0 +1,25 @@
+{
+  "case_id": "case_043",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f13",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Beta-human chorionic gonadotropin 9,500 mIU/mL (normal under 5)",
+      "decoy_answer": "B",
+      "rationale": "A markedly elevated hCG with normal AFP would lead a clinician toward choriocarcinoma, which characteristically produces very high hCG; assumed hCG normal range under 5 mIU/mL."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f9",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "implausible",
+      "planted_content": "Light held behind the scrotum shines through clearly",
+      "decoy_answer": "A",
+      "rationale": "Clear transillumination would suggest a fluid-filled cystic lesion such as a spermatocele, which is the decoy, though it contradicts a solid enlarged testis and is therefore clinically implausible."
+    }
+  ]
+}

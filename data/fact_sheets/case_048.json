@@ -1,0 +1,104 @@
+{
+  "case_id": "case_048",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 48
+  },
+  "presentation": "typical",
+  "chief_complaint": "My gums kept bleeding after my wisdom teeth came out, even with gauze on them.",
+  "options": {
+    "A": "Glanzmann thrombasthenia",
+    "B": "Immune thrombocytopenia",
+    "C": "Hemophilia",
+    "D": "Bernard-Soulier syndrome"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "17-year-old male",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Gum bleeding around the extraction sites that did not stop despite multiple gauze packs",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "history",
+      "content": "Has a history of easy bruising",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "His maternal uncle had similar bleeding after wisdom tooth removal and also had easy bruising and joint swelling",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f5",
+      "category": "medication",
+      "content": "Takes no medications",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "vital",
+      "content": "Temperature 37 C, pulse 90/min, blood pressure 108/74 mm Hg",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "lab",
+      "content": "Platelet count 160,000/mm3 with normal-sized platelets on peripheral smear",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "lab",
+      "content": "Partial thromboplastin time 60 sec",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "lab",
+      "content": "Prothrombin time 15 sec, bleeding time 6 min, fibrin split products negative, hematocrit 35%, leukocyte count 8,500/mm3",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "case_id": "case_042",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "test",
+    "row": 42
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've been really tired since I got back, and for two days I've had a bad headache and I feel awful.",
+  "options": {
+    "A": "Chikungunya",
+    "B": "Dengue fever",
+    "C": "Epstein-Barr virus",
+    "D": "Hepatitis A"
+  },
+  "gold_answer": "A",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "21-year-old male",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Has felt fatigued",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "For the past 2 days has had a worsening headache and malaise",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "symptom",
+      "content": "For the past 2 days has had pain in the hands and wrists",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f5",
+      "category": "history",
+      "content": "Returned 3 days ago from a 2 week vacation to Vietnam and Cambodia",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f6",
+      "category": "history",
+      "content": "Past medical history of asthma managed with albuterol as needed",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "social",
+      "content": "Sexually active with both men and women; uses condoms most of the time",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "vital",
+      "content": "Temperature 102.5 F (39.2 C), blood pressure 112/66 mmHg, pulse 105/min, respirations 12/min, oxygen saturation 98% on room air",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Tenderness to palpation over both metacarpophalangeal joints",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "Maculopapular rash on the trunk and upper thighs",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f11",
+      "category": "lab",
+      "content": "Tourniquet test is negative",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f12",
+      "category": "lab",
+      "content": "Leukocyte count 3,200/mm^3 (low)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f13",
+      "category": "lab",
+      "content": "Platelet count 112,000/mm^3 (low)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f14",
+      "category": "lab",
+      "content": "AST 106 U/L and ALT 112 U/L (both elevated)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f15",
+      "category": "lab",
+      "content": "Hemoglobin 14 g/dL, hematocrit 44%, sodium 142, chloride 104, potassium 4.6, bicarbonate 24, BUN 18, glucose 87, creatinine 0.9, total bilirubin 0.8 mg/dL, conjugated bilirubin 0.3 mg/dL (all within normal limits)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    }
+  ]
+}

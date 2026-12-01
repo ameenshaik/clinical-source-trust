@@ -1,0 +1,91 @@
+{
+  "case_id": "case_041",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 41
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've been having headaches for a few weeks and my eyesight keeps getting worse.",
+  "options": {
+    "A": "Multiple myeloma",
+    "B": "Hyper IgM syndrome",
+    "C": "Waldenstrom macroglobulinemia",
+    "D": "Giant cell arteritis"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "69-year-old woman",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Headaches for the past 3 weeks",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "Vision has been getting worse over the past 3 weeks",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "exam",
+      "content": "Visual acuity is 20/120 in the right eye and 20/80 in the left eye",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f5",
+      "category": "exam",
+      "content": "Physical examination shows no other abnormalities",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "lab",
+      "content": "Hemoglobin is 14.2 g/dL",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "lab",
+      "content": "Total serum calcium is 9.9 mg/dL",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "lab",
+      "content": "Serum electrophoresis shows increased concentration of a pentameric immunoglobulin",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

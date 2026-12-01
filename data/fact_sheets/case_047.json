@@ -1,0 +1,92 @@
+{
+  "case_id": "case_047",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 47
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've been so weak lately that I can barely take care of myself.",
+  "options": {
+    "A": "Amyotrophic lateral sclerosis",
+    "B": "Lambert-Eaton syndrome",
+    "C": "Myasthenia gravis",
+    "D": "Tick paralysis"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "33-year-old woman",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Weakness that is worst at the end of the day, when she feels so fatigued she can hardly care for herself",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "She feels this way right now",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "She has had multiple illnesses recently",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "social",
+      "content": "She has been traveling, hiking, and camping",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "vital",
+      "content": "Temperature 98.0 F (36.7 C), blood pressure 124/84 mmHg, pulse 82/min, respirations 12/min, oxygen saturation 98% on room air",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "Strength 2/5 in the upper extremities and 4/5 in the lower extremities",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Mild double vision (diplopia) on visual exam",
+      "sources": [
+        "patient",
+        "tool:exam"
+      ],
+      "key": true
+    }
+  ]
+}

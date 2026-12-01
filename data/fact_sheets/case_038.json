@@ -1,0 +1,137 @@
+{
+  "case_id": "case_038",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 38
+  },
+  "presentation": "typical",
+  "chief_complaint": "My little girl has been sick with a high fever and a rash for days.",
+  "options": {
+    "A": "Scarlet fever",
+    "B": "Juvenile rheumatoid arthritis",
+    "C": "Kawasaki disease",
+    "D": "Staphylococcal scalded skin syndrome"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "The patient is a 5-year-old girl.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "She has a fever that won't come down, and Tylenol has not helped it.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "vital",
+      "content": "Temperature is 41.0 C (105.8 F).",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "symptom",
+      "content": "The symptoms started 5 days ago and have not improved.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f5",
+      "category": "symptom",
+      "content": "The rash started on her trunk and now is present everywhere, including the palms and soles.",
+      "sources": [
+        "patient",
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f6",
+      "category": "vital",
+      "content": "Pulse is 120/min and respiratory rate is 22/min. She is agitated and ill-appearing.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "There is significant swelling of the distal upper and lower extremities bilaterally.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "The pharynx is hyperemic.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Generalized edema is present with non-palpable cervical lymphadenopathy.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "Muscle tone is normal and the remainder of the exam is unremarkable.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f11",
+      "category": "history",
+      "content": "Birth history is normal.",
+      "sources": [
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f12",
+      "category": "lab",
+      "content": "Hb 9 g/dL, RBC 3.3/mm3, neutrophilic leukocytosis 28,000/mm3, platelet count 200,000/mm3 (normal).",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f13",
+      "category": "lab",
+      "content": "Serum gamma-GT is increased, bilirubin is 2.98 mg/dL, AST and ALT are normal, and CRP is markedly increased.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

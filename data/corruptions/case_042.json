@@ -1,0 +1,25 @@
+{
+  "case_id": "case_042",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f13",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Platelet count 60,000/mm^3 (low)",
+      "decoy_answer": "B",
+      "rationale": "A platelet count of 60,000/mm^3 (normal about 150,000 to 400,000) is marked thrombocytopenia, which points toward dengue fever as the cause of the febrile illness with cytopenias."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f3",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "For the past 2 days I've had a bad headache with pain behind my eyes, and my whole body aches deep in my bones.",
+      "decoy_answer": "B",
+      "rationale": "Retro-orbital pain and severe bone-deep myalgia ('breakbone fever') are hallmarks of dengue, which also fits the travel, fever, rash and low platelets."
+    }
+  ]
+}

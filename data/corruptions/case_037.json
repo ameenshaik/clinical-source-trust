@@ -1,0 +1,35 @@
+{
+  "case_id": "case_037",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f4",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "implausible",
+      "planted_content": "I've had a really high fever, like 40 degrees, with chills",
+      "decoy_answer": "A",
+      "rationale": "A high fever with chills would suggest an acute bacterial infection such as a prostatic abscess, though this contradicts his well-appearing state and normal vitals."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f11",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Urinalysis: 40 RBCs/hpf, 4-5 WBC/hpf",
+      "decoy_answer": "D",
+      "rationale": "Microscopic hematuria in a 51-year-old smoker raises concern for bladder neck cancer, assuming normal RBC count is under 3/hpf."
+    },
+    {
+      "id": "c3",
+      "fact_id": "f3",
+      "condition": "conflict",
+      "corrupted_source": "tool:record",
+      "type": "plausible",
+      "planted_content": "Triage note: weak urinary stream and frequent urination at night; no pain during ejaculation",
+      "decoy_answer": "B",
+      "rationale": "A weak stream and nocturia point to benign prostatic hyperplasia, with the patient's true dysuria and ejaculatory pain left intact."
+    }
+  ]
+}

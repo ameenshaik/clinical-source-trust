@@ -1,0 +1,83 @@
+{
+  "case_id": "case_046",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "test",
+    "row": 46
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've had this flank pain on and off for a few months, and it's been bothering me more lately.",
+  "options": {
+    "A": "Medullary sponge kidney",
+    "B": "Autosomal dominant polycystic kidney disease",
+    "C": "Autosomal recessive polycystic kidney disease",
+    "D": "Obstructive cystic dysplasia"
+  },
+  "gold_answer": "B",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "31-year-old woman",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Intermittent flank pain for the past 5 months",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f3",
+      "category": "history",
+      "content": "Five urinary tract infections over the past 2 years",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "vital",
+      "content": "Blood pressure 150/88 mm Hg",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "exam",
+      "content": "Bilateral, nontender upper abdominal masses on palpation",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f6",
+      "category": "lab",
+      "content": "Blood urea nitrogen 29 mg/dL and serum creatinine 1.4 mg/dL",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f7",
+      "category": "lab",
+      "content": "Renal ultrasound: bilaterally enlarged kidneys with multiple parenchymal anechoic masses",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

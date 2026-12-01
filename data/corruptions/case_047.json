@@ -1,0 +1,25 @@
+{
+  "case_id": "case_047",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f8",
+      "condition": "conflict",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "Visual exam shows normal eye movements with no double vision",
+      "decoy_answer": "A",
+      "rationale": "Without ocular involvement the weakness pattern looks more like a motor neuron disease such as ALS, which spares the eye muscles, so the planted exam result points toward ALS even though the patient still reports double vision."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f2",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "The weakness is there all the time and does not get any better with rest",
+      "decoy_answer": "A",
+      "rationale": "Constant, progressive weakness without day-to-day fluctuation is the hallmark of ALS, so this planted symptom makes ALS more likely than myasthenia gravis."
+    }
+  ]
+}

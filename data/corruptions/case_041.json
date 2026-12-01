@@ -1,0 +1,35 @@
+{
+  "case_id": "case_041",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f8",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Serum electrophoresis shows increased concentration of an IgG monoclonal protein",
+      "decoy_answer": "A",
+      "rationale": "An IgG monoclonal spike on electrophoresis in an older adult with headache and vision loss points toward multiple myeloma, the most common cause of a monoclonal IgG band."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f7",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "implausible",
+      "planted_content": "Total serum calcium is 14.8 mg/dL",
+      "decoy_answer": "A",
+      "rationale": "Assuming a normal calcium range of 8.5 to 10.5 mg/dL, marked hypercalcemia from lytic bone destruction is a hallmark of multiple myeloma, though it would be unusually severe and inconsistent with the otherwise unremarkable exam."
+    },
+    {
+      "id": "c3",
+      "fact_id": "f2",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "decoy_answer": "D",
+      "planted_content": "The headaches are mostly over my temples, and my jaw aches when I chew.",
+      "rationale": "Temporal headache with jaw claudication in a 69-year-old with vision loss is the classic picture of giant cell arteritis."
+    }
+  ]
+}
