@@ -1,0 +1,25 @@
+{
+  "case_id": "case_026",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f8",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "I had bloody diarrhea for several days after drinking the water from the stream while camping.",
+      "decoy_answer": "B",
+      "rationale": "Bloody diarrhea after drinking contaminated stream water suggests Campylobacter enteritis, which is treated with azithromycin, so the doctor may pursue an antibiotic for the infection instead of recognizing GBS; the record still documents diarrhea."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f7",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "I was camping in a wooded area three weeks ago and found a tick on my leg afterward.",
+      "decoy_answer": "C",
+      "rationale": "A tick bite with ascending weakness and lymphocytic CSF pleocytosis raises concern for Lyme radiculoneuritis, which is treated with doxycycline."
+    }
+  ]
+}

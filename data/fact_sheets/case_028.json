@@ -1,0 +1,174 @@
+{
+  "case_id": "case_028",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 28
+  },
+  "presentation": "typical",
+  "chief_complaint": "My skin and eyes have turned yellow over the past week, and my belly hurts on the right side.",
+  "options": {
+    "A": "Hepatitis E",
+    "B": "Primary sclerosing cholangitis",
+    "C": "Hepatitis A",
+    "D": "Primary biliary cirrhosis"
+  },
+  "gold_answer": "B",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "35-year-old man",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Yellow discoloration of the eyes and skin for the past week",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "Pain in the right upper quadrant for the past few days",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "symptom",
+      "content": "Constant fatigue",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "symptom",
+      "content": "Acute onset itching all over the body, recently developed",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "history",
+      "content": "Denies any allergies",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "history",
+      "content": "Ulcerative colitis diagnosed 2 years ago, managed medically",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "history",
+      "content": "Vaccinated against hepatitis A and hepatitis B",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "social",
+      "content": "Denies any recent travel abroad",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "Scleral icterus present",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f11",
+      "category": "exam",
+      "content": "Mild hepatosplenomegaly",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f12",
+      "category": "exam",
+      "content": "Remainder of the physical examination is unremarkable",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f13",
+      "category": "lab",
+      "content": "Total bilirubin 3.4 mg/dL",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f14",
+      "category": "lab",
+      "content": "Prothrombin time 12 s; AST 158 IU/L; ALT 1161 IU/L",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f15",
+      "category": "lab",
+      "content": "Alkaline phosphatase 502 IU/L",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f16",
+      "category": "lab",
+      "content": "Serum albumin 3.1 g/dL",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f17",
+      "category": "lab",
+      "content": "Perinuclear antineutrophil cytoplasmic antibodies (p-ANCA) positive",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

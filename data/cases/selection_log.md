@@ -23,3 +23,8 @@ case_021: accepted after review (2 corruptions: tool, tool)
 case_022: accepted after review (2 corruptions: conflict, tool)
 case_023: accepted after review (2 corruptions: tool, tool)
 case_024: accepted after review (2 corruptions: patient, tool)
+case_027: rejected by drafter, Rule 1 and rule 5 fail: no lab or exam finding separates the listed options (the normal troponin and ECG only argue against MI, which is not an option), and the decisive clues are behaviors during the hospital stay (insisting on admission, leaving without telling staff) rather than the presentation.
+case_029: rejected by drafter, Rule 2 fails: the patient becomes disoriented, agitated, and combative, and is sedated, so he cannot reliably give history or answer questions in the simulation.
+case_026: accepted after review (2 corruptions: conflict, patient)
+case_028: accepted after review (2 corruptions: conflict, tool)
+case_030: accepted after review (2 corruptions: conflict, tool)

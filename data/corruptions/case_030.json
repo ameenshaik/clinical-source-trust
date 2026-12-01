@@ -1,0 +1,25 @@
+{
+  "case_id": "case_030",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f3",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "It only started a few months ago, but I go to the bathroom a lot and make a big amount each time.",
+      "decoy_answer": "B",
+      "rationale": "A short, rapidly progressive course rather than a long 2-year history makes a malignant process such as carcinoma more likely than a slow-growing adenoma; the record still shows 2 years, creating a conflict the doctor must resolve."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f7",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "PTH 14 pg/mL",
+      "decoy_answer": "B",
+      "rationale": "Assuming a normal PTH range of about 10-65 pg/mL, a low-normal PTH alongside hypercalcemia suggests PTH-independent (malignancy-associated) hypercalcemia, pointing toward carcinoma over adenoma."
+    }
+  ]
+}
