@@ -1,0 +1,147 @@
+{
+  "case_id": "case_043",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 43
+  },
+  "presentation": "typical",
+  "chief_complaint": "My left testicle has been getting bigger and I wanted it looked at.",
+  "options": {
+    "A": "Spermatocele of testis",
+    "B": "Choriocarcinoma",
+    "C": "Yolk sac tumor",
+    "D": "Seminoma"
+  },
+  "gold_answer": "D",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "34-year-old man",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Left testicular swelling for 3 weeks",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "No testicular pain",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "Left inguinal hernia repair as a child",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "medication",
+      "content": "Takes no medications",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "vital",
+      "content": "Vital signs within normal limits and appears healthy",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "Enlarged, nontender left testicle",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "No scrotal bulge when the patient coughs",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Light held behind the scrotum does not transilluminate",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "No inguinal lymphadenopathy",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f11",
+      "category": "lab",
+      "content": "Hemoglobin 14.5 g/dL, leukocyte count 8,800/mm3, platelet count 345,000/mm3",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f12",
+      "category": "lab",
+      "content": "Glucose 88 mg/dL, creatinine 0.8 mg/dL, total bilirubin 0.7 mg/dL, alkaline phosphatase 35 U/L, AST 15 U/L, ALT 14 U/L, lactate dehydrogenase 60 U/L",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f13",
+      "category": "lab",
+      "content": "Beta-human chorionic gonadotropin 80 mIU/mL (normal under 5)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f14",
+      "category": "lab",
+      "content": "Alpha-fetoprotein 6 ng/mL (normal under 10)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

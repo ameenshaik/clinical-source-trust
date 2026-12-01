@@ -1,0 +1,104 @@
+{
+  "case_id": "case_050",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "test",
+    "row": 50
+  },
+  "presentation": "typical",
+  "chief_complaint": "I have been feeling really weak lately and it is hard to use my arms.",
+  "options": {
+    "A": "Cervical spine fracture",
+    "B": "Intracranial hemorrhage",
+    "C": "Syringomyelia",
+    "D": "Conversion disorder"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "The patient is a 17-year-old male.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "history",
+      "content": "He was the unrestrained driver in a head-on car collision about 4 months ago.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "history",
+      "content": "Past medical history of asthma, depression, and anxiety.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "medication",
+      "content": "He is not currently taking any medications.",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "vital",
+      "content": "At the emergency department after the crash: temperature 99.5 F (37.5 C), blood pressure 90/60 mmHg, pulse 115/min, respirations 22/min, oxygen saturation 99% on room air, with a normal cardiopulmonary exam and strong distal pulses.",
+      "sources": [
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "history",
+      "content": "After the crash he was discharged from the emergency department with follow-up instructions because no significant fractures or injuries were found.",
+      "sources": [
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f7",
+      "category": "symptom",
+      "content": "Weakness in both arms, with upper extremity strength 1/5.",
+      "sources": [
+        "patient",
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Reduced sensation in both upper extremities.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Lower extremity strength is 5/5 with intact sensation.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    }
+  ]
+}

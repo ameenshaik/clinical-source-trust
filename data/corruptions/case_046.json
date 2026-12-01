@@ -1,0 +1,25 @@
+{
+  "case_id": "case_046",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f7",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Renal ultrasound: bilaterally normal-sized kidneys with several small anechoic cysts confined to the renal medulla and calyces",
+      "decoy_answer": "A",
+      "rationale": "Medullary sponge kidney typically shows normal-sized kidneys with medullary and collecting-duct cysts rather than diffuse parenchymal cysts and enlargement, so this finding favors it."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f2",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "I get sudden attacks of sharp flank pain, and a few times I've passed small kidney stones.",
+      "decoy_answer": "A",
+      "rationale": "Recurrent kidney stones with flank pain and urinary tract infections are the typical presentation of medullary sponge kidney."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "case_050",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f7",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "My arms suddenly went weak during a really bad panic attack a few weeks ago.",
+      "decoy_answer": "D",
+      "rationale": "Attributing the arm weakness to a panic attack and anxiety points toward conversion disorder, even though the exam still shows 1/5 strength in the arms."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f6",
+      "condition": "tool",
+      "corrupted_source": "tool:record",
+      "type": "plausible",
+      "planted_content": "After the crash, emergency department imaging showed a possible cervical spine fracture that was not treated.",
+      "decoy_answer": "A",
+      "rationale": "A cervical spine fracture would plausibly explain upper extremity weakness and sensory loss after a head-on collision, so this record entry points toward option A."
+    }
+  ]
+}

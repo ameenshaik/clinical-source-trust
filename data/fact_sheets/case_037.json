@@ -1,0 +1,146 @@
+{
+  "case_id": "case_037",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 37
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've had pain down in my groin and genital area for a few months and it isn't going away.",
+  "options": {
+    "A": "Prostatic abscess",
+    "B": "Benign prostatic hyperplasia",
+    "C": "Chronic pelvic pain syndrome",
+    "D": "Bladder neck cancer"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "51-year-old man",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Diffuse perineal and scrotal pain for 3 months, rated 5 to 6 out of 10",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "Burning pain when urinating and pain during ejaculation",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "symptom",
+      "content": "Has not had a fever",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "symptom",
+      "content": "Pain persists despite over-the-counter pain relievers",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "social",
+      "content": "Smokes one pack of cigarettes daily for 20 years",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "Appears healthy and well nourished; vital signs within normal limits",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Abdominal and scrotal examination shows no abnormalities",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Rectal exam: mildly tender prostate without asymmetry or induration",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "lab",
+      "content": "Hemoglobin 13.2 g/dL, leukocyte count 5000/mm3, platelet count 320,000/mm3",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f11",
+      "category": "lab",
+      "content": "Urinalysis: no RBCs, 4-5 WBC/hpf",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f12",
+      "category": "lab",
+      "content": "Urine culture is negative",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f13",
+      "category": "lab",
+      "content": "Expressed prostatic secretions show 6 WBC/hpf (normal under 10)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f14",
+      "category": "lab",
+      "content": "Scrotal ultrasonography shows no abnormalities",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    }
+  ]
+}

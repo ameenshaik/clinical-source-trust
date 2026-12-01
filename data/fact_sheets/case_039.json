@@ -1,0 +1,130 @@
+{
+  "case_id": "case_039",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 39
+  },
+  "presentation": "atypical",
+  "chief_complaint": "I'm getting by, but things haven't been the same since my husband passed away last year.",
+  "options": {
+    "A": "Osteopenia",
+    "B": "Osteoporosis",
+    "C": "Osteomalacia",
+    "D": "Hyperparathyroidism"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "64-year-old female",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Has diffuse muscle aches and pains",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "social",
+      "content": "Husband died last year; has trouble caring for herself, cooking, cleaning, and paying her bills, though she can get by",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "Past medical history of anxiety and seasonal affective disorder",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "medication",
+      "content": "Not currently taking any medications",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "exam",
+      "content": "Has lost weight; appears gaunt, with depressed affect on exam; BMI and height have decreased since last annual visit",
+      "sources": [
+        "patient",
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "Cardiac, pulmonary, and abdominal exams within normal limits",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "lab",
+      "content": "Serum calcium 8.0 mg/dL (low)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "lab",
+      "content": "Serum phosphorus 2.6 mg/dL (low)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "lab",
+      "content": "Parathyroid hormone 855 pg/mL (markedly elevated)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f11",
+      "category": "lab",
+      "content": "Serum magnesium 1.5 mEq/L (low) and alkaline phosphatase 135 U/L (mildly elevated)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f12",
+      "category": "lab",
+      "content": "Sodium, potassium, chloride, bicarbonate, BUN, creatinine, glucose, hemoglobin, platelets, and leukocyte count within normal limits",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    }
+  ]
+}

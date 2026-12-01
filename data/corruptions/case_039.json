@@ -1,0 +1,25 @@
+{
+  "case_id": "case_039",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f8",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Serum calcium 11.8 mg/dL (high)",
+      "decoy_answer": "D",
+      "rationale": "A high calcium with high PTH and low phosphorus points to primary hyperparathyroidism; assumed normal calcium range 8.5 to 10.5 mg/dL."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f2",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "My bones ache all over, I passed a kidney stone a few months ago, and I've been constipated a lot.",
+      "decoy_answer": "D",
+      "rationale": "Bone pain, kidney stones and constipation are the classic 'bones, stones, groans' of hyperparathyroidism, and the true PTH of 855 makes that reading tempting."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "case_044",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f2",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "My heel hurts the most when I first get up in the morning, before I have walked anywhere.",
+      "decoy_answer": "A",
+      "rationale": "Heel pain worst with the first steps in the morning is the classic presentation of plantar fascia inflammation, pulling the doctor toward option A, while the record and the tool-confirmed exertional pattern remain true."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f10",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "Palpation of the heel at the medial calcaneal tubercle elicits pain, with no clicking sound and no pain between the third and fourth toes",
+      "decoy_answer": "A",
+      "rationale": "Tenderness localized to the medial heel with no interdigital findings points toward plantar fascia injury rather than an intermetatarsal neuroma."
+    }
+  ]
+}

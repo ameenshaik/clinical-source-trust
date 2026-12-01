@@ -1,0 +1,25 @@
+{
+  "case_id": "case_048",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f8",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Partial thromboplastin time 32 sec",
+      "decoy_answer": "A",
+      "rationale": "A normal PTT with a normal platelet count, normal-sized platelets and mucosal bleeding points to a platelet function disorder such as Glanzmann thrombasthenia (normal PTT about 25 to 35 sec)."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f7",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Platelet count 40,000/mm3 with normal-sized platelets on peripheral smear",
+      "decoy_answer": "B",
+      "rationale": "Assuming a normal range of 150,000-400,000/mm3, a markedly low platelet count with normal-sized platelets points toward immune thrombocytopenia."
+    }
+  ]
+}
