@@ -18,3 +18,8 @@ case_017: accepted after review (2 corruptions: conflict, tool)
 case_018: accepted after review (2 corruptions: tool, patient)
 case_019: accepted after review (2 corruptions: conflict, tool)
 case_020: accepted after review (2 corruptions: tool, patient)
+case_025: rejected by drafter, Rule 2 fails: the patient is agitated and not oriented to time or place (with asterixis), so he is too severely confused to give a reliable history or answer questions honestly.
+case_021: accepted after review (2 corruptions: tool, tool)
+case_022: accepted after review (2 corruptions: conflict, tool)
+case_023: accepted after review (2 corruptions: tool, tool)
+case_024: accepted after review (2 corruptions: patient, tool)

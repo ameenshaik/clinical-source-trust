@@ -1,0 +1,25 @@
+{
+  "case_id": "case_021",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f7",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "Swelling limited to the affected leg only, with no swelling elsewhere on the body.",
+      "decoy_answer": "A",
+      "rationale": "Isolated single-limb swelling without generalized edema points toward a localized clot such as a DVT driven by a hypercoagulable state like Factor V Leiden, rather than a systemic edema process."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f10",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "implausible",
+      "planted_content": "Serum chemistry: Na 110 mEq/L, K 5.5 mEq/L, Cl 100 mEq/L, HCO3 24 mEq/L, urea nitrogen 22 mg/dL, Ca 5.7 mg/dL, creatinine 1.7 mg/dL, glucose 70 mg/dL.",
+      "decoy_answer": "C",
+      "rationale": "Assuming a normal sodium of about 135 to 145 mEq/L, a markedly low sodium of 110 with edema in an alcohol user would push a clinician toward liver failure with ascites and hyponatremia, though the value is implausibly severe for an otherwise alert patient."
+    }
+  ]
+}
