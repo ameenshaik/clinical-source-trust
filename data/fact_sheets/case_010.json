@@ -1,0 +1,195 @@
+{
+  "case_id": "case_010",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 10
+  },
+  "presentation": "typical",
+  "chief_complaint": "I feel really sick and so tired.",
+  "options": {
+    "A": "Preeclampsia",
+    "B": "Acute fatty liver of pregnancy",
+    "C": "Intrahepatic cholestasis of pregnancy",
+    "D": "Acute viral hepatitis B"
+  },
+  "gold_answer": "B",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "32-year-old woman, gravida 2 para 1, 31 weeks pregnant.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Confusion, responds to sound and speaks in short sentences.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "Three days ago she developed diffuse abdominal pain, malaise, nausea, and vomiting.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "Two-year history of gastroesophageal reflux disease.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "medication",
+      "content": "Only medication is esomeprazole.",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "history",
+      "content": "Spent 2 weeks in Belize for her honeymoon, about 4 months ago.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "history",
+      "content": "Previous pregnancy complicated by preeclampsia, terminated by induction of labor at 37 weeks.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "vital",
+      "content": "Temperature 38 C (100 F), pulse 82/min, respirations 19/min, blood pressure 118/79 mm Hg.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Yellowish scleral discoloration, abdominal distention, right upper quadrant tenderness, and asterixis (flapping tremor with hands extended).",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "Uterus consistent in size with 31-week gestation.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f11",
+      "category": "lab",
+      "content": "Hematocrit 26%, platelet count 90,000/mm3, leukocyte count 10,500/mm3.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f12",
+      "category": "lab",
+      "content": "Prothrombin time 34 seconds and partial thromboplastin time 48 seconds.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f13",
+      "category": "lab",
+      "content": "Serum glucose 62 mg/dL.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f14",
+      "category": "lab",
+      "content": "Serum total protein 5.0 g/dL, albumin 2.6 g/dL, creatinine 2.1 mg/dL.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f15",
+      "category": "lab",
+      "content": "Total bilirubin 9.2 mg/dL with indirect bilirubin 4.2 mg/dL.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f16",
+      "category": "lab",
+      "content": "Aspartate aminotransferase 445 U/L, alanine aminotransferase 485 U/L, alkaline phosphatase 36 U/L.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f17",
+      "category": "lab",
+      "content": "Anti-HAV IgM negative, anti-HAV IgG positive, HBsAg negative, anti-HBs positive, anti-HCV negative.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f18",
+      "category": "lab",
+      "content": "Anti-HBc antibody negative.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f19",
+      "category": "lab",
+      "content": "Urine studies show no abnormalities.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    }
+  ]
+}

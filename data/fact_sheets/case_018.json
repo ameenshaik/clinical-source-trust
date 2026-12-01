@@ -1,0 +1,93 @@
+{
+  "case_id": "case_018",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "test",
+    "row": 18
+  },
+  "presentation": "typical",
+  "chief_complaint": "I got hurt in a car crash and my chest is really hurting.",
+  "options": {
+    "A": "Cardiac contusion",
+    "B": "Hemorrhage",
+    "C": "Pulmonary contusion",
+    "D": "Takotsubo cardiomyopathy"
+  },
+  "gold_answer": "A",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "The patient is a 27-year-old man.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "history",
+      "content": "He was the unrestrained front seat driver in a head-on motor vehicle collision.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "He is currently complaining of chest pain.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "vital",
+      "content": "Temperature 99.5°F (37.5°C), blood pressure 107/58 mmHg, pulse 120/min, respirations 17/min, oxygen saturation 98% on room air.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "lab",
+      "content": "ECG is notable only for sinus tachycardia.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "lab",
+      "content": "Troponin is elevated.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f7",
+      "category": "lab",
+      "content": "Pulmonary capillary wedge pressure is elevated.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Physical exam shows bruising over the chest wall.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    }
+  ]
+}

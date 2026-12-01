@@ -1,0 +1,121 @@
+{
+  "case_id": "case_020",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 20
+  },
+  "presentation": "typical",
+  "chief_complaint": "My stomach has really been hurting for three days, and the pain goes through to my back.",
+  "options": {
+    "A": "Duodenal ulcer",
+    "B": "Superior mesenteric artery embolism",
+    "C": "Acute pancreatitis",
+    "D": "Abdominal aortic aneurysm"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "symptom",
+      "content": "Severe mid-epigastric abdominal pain for 3 days that radiates to the back",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f2",
+      "category": "history",
+      "content": "Past history of hypertension, diabetes mellitus, and hypertriglyceridemia",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "medication",
+      "content": "Prescription medications: enalapril, metformin, sitagliptin, glargine, lispro, and fenofibrate",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "social",
+      "content": "Has not smoked a cigarette in more than 35 years",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "social",
+      "content": "Drinks only 1 or 2 drinks on special occasions such as weddings and family reunions",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "vital",
+      "content": "BP 146/90 mm Hg, heart rate 88/min, respiratory rate 10/min, temperature 37.8 C (100.0 F)",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "Alert and uncomfortable; no jaundice; neck supple; no heart murmurs; lungs clear; epigastric tenderness on palpation; liver palpable along costal margin; Murphy's sign negative",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "lab",
+      "content": "Triglycerides 942 mg/dL",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "lab",
+      "content": "Lipase 250 U/L and amylase 110 U/L",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "lab",
+      "content": "Na 138, K 4.2, Cl 108, HCO3 20, BUN 178 mg/dL, Cr 1.0 mg/dL, glucose 154 mg/dL, LDL 117, HDL 48, AST 45, ALT 48, GGT 27",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f11",
+      "category": "demographics",
+      "content": "47 years old (sex not stated)",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    }
+  ]
+}

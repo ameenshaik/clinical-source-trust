@@ -1,0 +1,25 @@
+{
+  "case_id": "case_017",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f3",
+      "condition": "conflict",
+      "corrupted_source": "tool:record",
+      "type": "plausible",
+      "planted_content": "Medical record lists breast cancer 15 years ago with recurrence in the spine 1 year ago, under ongoing oncology follow-up",
+      "decoy_answer": "D",
+      "rationale": "A recorded spinal recurrence of breast cancer makes bone metastasis with a vertebral fracture a strong alternative, while the patient's own account of a remote lumpectomy stays true."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f10",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Gamma-glutamyl transferase (GGT) is 120 U/L (normal 0 to 30 U/L)",
+      "decoy_answer": "B",
+      "rationale": "Elevated GGT alongside elevated ALP suggests a hepatobiliary cholestatic process such as primary biliary cholangitis, assuming a normal GGT range of 0 to 30 U/L."
+    }
+  ]
+}

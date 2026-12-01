@@ -1,0 +1,102 @@
+{
+  "case_id": "case_019",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 19
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've been getting short of breath when I walk and I have a dry cough that won't go away.",
+  "options": {
+    "A": "Pleuropulmonary fibroelastosis",
+    "B": "Pulmonary Langerhans cells histiocytosis",
+    "C": "Chronic hypersensitivity pneumonitis",
+    "D": "Idiopathic pulmonary fibrosis"
+  },
+  "gold_answer": "D",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "65-year-old man",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Shortness of breath on exertion and a dry cough for about a year",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "social",
+      "content": "Heavy smoker with a 25 pack-year smoking history",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "vital",
+      "content": "Heart rate 95/min, respiratory rate 26/min, blood pressure 110/75 mm Hg",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "exam",
+      "content": "Nail clubbing and bilateral persistent crackling rales on lung examination",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f6",
+      "category": "lab",
+      "content": "Chest radiograph shows symmetric basal reticulonodular opacities with decreased lung fields",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f7",
+      "category": "lab",
+      "content": "Diffusing capacity of the lungs for carbon monoxide (DLCO) is 43%",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "lab",
+      "content": "Oxygen saturation (SaO2) is 94% at rest and 72% with exercise",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "social",
+      "content": "Works as an engineer",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    }
+  ]
+}

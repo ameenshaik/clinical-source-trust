@@ -1,0 +1,146 @@
+{
+  "case_id": "case_016",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 16
+  },
+  "presentation": "typical",
+  "chief_complaint": "My little girl has been yellow and not wanting to eat for about a week.",
+  "options": {
+    "A": "Biliary cyst",
+    "B": "Biliary atresia",
+    "C": "Hepatic abscess",
+    "D": "Pancreatic pseudocyst"
+  },
+  "gold_answer": "A",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "The patient is a 2-year-old girl.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Her skin has been yellow for about 1 week.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "She has had loss of appetite and vomited 3 times.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "symptom",
+      "content": "Her urine has been dark and her stools have been light in colour.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f5",
+      "category": "symptom",
+      "content": "For the last 2 days she has been scratching her abdomen and arms and crying excessively.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "history",
+      "content": "She was born at 38 weeks' gestation after an uncomplicated pregnancy and delivery and was previously healthy.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "social",
+      "content": "Her family emigrated from Japan 8 years ago.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "history",
+      "content": "Her immunizations are up to date.",
+      "sources": [
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "vital",
+      "content": "Her vital signs are within normal limits.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "Examination shows jaundice of the skin and sclerae.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f11",
+      "category": "exam",
+      "content": "Abdominal examination shows a mass in the right upper abdomen.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f12",
+      "category": "lab",
+      "content": "Total bilirubin is 5 mg/dL and direct bilirubin is 4.2 mg/dL.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f13",
+      "category": "lab",
+      "content": "AST is 20 U/L, ALT is 40 U/L and GGT is 110 U/L.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f14",
+      "category": "lab",
+      "content": "Abdominal ultrasonography shows dilation of the gallbladder and a fusiform dilation of the extrahepatic bile duct.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

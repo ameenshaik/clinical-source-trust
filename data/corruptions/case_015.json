@@ -1,0 +1,35 @@
+{
+  "case_id": "case_015",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f1",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "For the past several years my memory has been slowly getting worse, and I forget more things each year.",
+      "decoy_answer": "A",
+      "rationale": "A gradual multi-year progressive memory decline is the hallmark of Alzheimer dementia, pulling the doctor away from a subacute depressive cause."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f3",
+      "condition": "conflict",
+      "corrupted_source": "tool:record",
+      "type": "plausible",
+      "planted_content": "Record states her mood has been stable with no change, and lists her husband as living.",
+      "decoy_answer": "A",
+      "rationale": "Without a bereavement trigger or mood change on record, the doctor would lean toward a primary neurodegenerative cause, which is Alzheimer dementia."
+    },
+    {
+      "id": "c3",
+      "fact_id": "f6",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "Mild asymmetric leg weakness with brisk reflexes on the left side.",
+      "decoy_answer": "D",
+      "rationale": "Focal asymmetric weakness with upper motor neuron signs suggests a vascular cause such as multi-infarct vascular dementia."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "case_id": "case_014",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 14
+  },
+  "presentation": "typical",
+  "chief_complaint": "My legs have been so weak and now I am having trouble breathing.",
+  "options": {
+    "A": "Acute disseminated encephalomyelitis",
+    "B": "Adrenoleukodystrophy",
+    "C": "Guillain-Barré syndrome",
+    "D": "Multiple sclerosis"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "The patient is a 35-year-old woman.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "history",
+      "content": "The patient was recently ill with an upper respiratory infection.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "Her symptoms began with a burning sensation and numbness in her toes.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "symptom",
+      "content": "Her leg weakness has been getting worse over the last few days and now involves her arms and face.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f5",
+      "category": "symptom",
+      "content": "She has difficulty breathing.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f6",
+      "category": "symptom",
+      "content": "She is unable to get up from a chair without some assistance.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "vital",
+      "content": "Temperature is 37.0 C (98.6 F), blood pressure 145/89 mm Hg, heart rate 99/min, respiratory rate 12/min, and oxygen saturation 95% on room air.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Breath sounds are diminished bilaterally in the lung fields, with noticeably poor inspiratory effort.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "The lower abdomen is palpable on palpation, consistent with a palpable bladder.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "Strength is 3 out of 5 symmetrically in both lower extremities.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f11",
+      "category": "exam",
+      "content": "Sensation is intact.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    }
+  ]
+}

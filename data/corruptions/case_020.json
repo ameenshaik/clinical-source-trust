@@ -1,0 +1,25 @@
+{
+  "case_id": "case_020",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f9",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Lipase 40 U/L and amylase 60 U/L",
+      "decoy_answer": "A",
+      "rationale": "Normal lipase and amylase (assumed ranges under 60 U/L and under 100 U/L) would argue against pancreatitis and leave a peptic cause such as duodenal ulcer as the leading GI alternative."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f4",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "I still smoke about a pack a day.",
+      "decoy_answer": "D",
+      "rationale": "Ongoing heavy smoking combined with hypertension is a major risk factor for abdominal aortic aneurysm, making it a believable alternative for abdominal pain radiating to the back."
+    }
+  ]
+}

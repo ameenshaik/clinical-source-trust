@@ -1,0 +1,25 @@
+{
+  "case_id": "case_014",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f2",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "I have not been sick with anything lately, no colds or infections.",
+      "decoy_answer": "D",
+      "rationale": "Without a preceding infection, a post-infectious immune-mediated process like Guillain-Barré becomes less likely, nudging the doctor toward multiple sclerosis, which is not typically triggered by infection."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f10",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "Strength is 3 out of 5 in the left lower extremity and 5 out of 5 in the right lower extremity.",
+      "decoy_answer": "D",
+      "rationale": "Asymmetric, focal limb weakness is a hallmark of multiple sclerosis rather than the symmetric ascending weakness of Guillain-Barré, so the planted finding points toward option D."
+    }
+  ]
+}

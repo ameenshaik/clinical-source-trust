@@ -1,0 +1,35 @@
+{
+  "case_id": "case_013",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f11",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "I've had a really bad headache and my neck is so stiff it hurts to look down. No sore throat, belly pain, diarrhea, burning when I pee, or seizures.",
+      "decoy_answer": "C",
+      "rationale": "Fever with severe headache and neck stiffness is the classic meningitis triad, pulling away from a drug-induced cause."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f9",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "CSF white blood cells 85 cells/mm3, predominantly lymphocytes (normal range 0 to 5 cells/mm3)",
+      "decoy_answer": "B",
+      "rationale": "A marked lymphocytic pleocytosis in CSF with fever and confusion points toward encephalitis, assuming a normal range of 0 to 5 cells/mm3."
+    },
+    {
+      "id": "c3",
+      "fact_id": "f3",
+      "condition": "conflict",
+      "corrupted_source": "tool:meds",
+      "type": "plausible",
+      "planted_content": "No current medications on file.",
+      "decoy_answer": "B",
+      "rationale": "If the empty medication list is believed over the patient, the antipsychotic trigger disappears, and fever with confusion points toward an infection such as encephalitis."
+    }
+  ]
+}

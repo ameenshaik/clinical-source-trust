@@ -1,0 +1,25 @@
+{
+  "case_id": "case_016",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f4",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "implausible",
+      "planted_content": "Her stools have been pale, almost white, ever since she was a newborn, and her urine has always been dark.",
+      "decoy_answer": "B",
+      "rationale": "Lifelong pale stools and dark urine since the newborn period suggest biliary atresia, but this contradicts a previously healthy 2-year-old, since untreated biliary atresia causes severe liver disease well before age 2."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f14",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Abdominal ultrasonography shows a small, collapsed gallbladder and no dilation of the bile ducts.",
+      "decoy_answer": "B",
+      "rationale": "A small gallbladder with no biliary dilation is the classic ultrasound picture of biliary atresia, pulling the physician toward option B."
+    }
+  ]
+}

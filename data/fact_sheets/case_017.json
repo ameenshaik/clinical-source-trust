@@ -1,0 +1,130 @@
+{
+  "case_id": "case_017",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 17
+  },
+  "presentation": "typical",
+  "chief_complaint": "My lower back has been really hurting since I got up from my chair a couple of weeks ago.",
+  "options": {
+    "A": "Type 1 osteopetrosis",
+    "B": "Primary biliary cholangitis",
+    "C": "Paget disease of bone",
+    "D": "Bone metastases"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "symptom",
+      "content": "Lower back pain that began suddenly 2 weeks ago after getting up from a chair",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f2",
+      "category": "history",
+      "content": "Hypertension and chronic bilateral knee pain",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f3",
+      "category": "history",
+      "content": "Breast cancer 15 years ago treated with lumpectomy",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "Mother has rheumatoid arthritis",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "medication",
+      "content": "Takes hydrochlorothiazide and acetaminophen",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "vital",
+      "content": "Appears well with vital signs within normal limits",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "Tenderness to palpation of the lower spine",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Both knees are enlarged and swollen",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Sensorineural hearing impairment of the left ear",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f10",
+      "category": "lab",
+      "content": "Gamma-glutamyl transferase (GGT) is 30 U/L (normal 0 to 30 U/L)",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f11",
+      "category": "lab",
+      "content": "Alkaline phosphatase (ALP) is 310 U/L and serum calcium is 10.2 mg/dL",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f12",
+      "category": "lab",
+      "content": "Spinal x-ray shows a fracture in the L4 vertebra",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

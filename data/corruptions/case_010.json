@@ -1,0 +1,25 @@
+{
+  "case_id": "case_010",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f3",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "For the past few weeks I have had terrible itching all over my body, and my skin feels like it burns.",
+      "decoy_answer": "C",
+      "rationale": "Weeks of generalized pruritus with jaundice is a hallmark of intrahepatic cholestasis of pregnancy, so the patient's report points toward option C."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f18",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Anti-HBc IgM antibody positive.",
+      "decoy_answer": "D",
+      "rationale": "A positive anti-HBc IgM indicates acute hepatitis B infection (HBsAg can be negative in the window period), pointing toward option D; the assumed normal is a negative result."
+    }
+  ]
+}

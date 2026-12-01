@@ -1,0 +1,25 @@
+{
+  "case_id": "case_018",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f6",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Troponin is within normal limits.",
+      "decoy_answer": "C",
+      "rationale": "A normal troponin (assumed reference below 0.04 ng/mL) argues against myocardial injury and shifts the picture toward a pulmonary contusion, with the bruising and chest pain attributed to the lungs."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f3",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "My chest hurts, but mostly I feel really dizzy and cold, and I keep feeling like I'm going to pass out.",
+      "decoy_answer": "B",
+      "rationale": "Dizziness, feeling cold, and near-fainting in a tachycardic trauma patient with borderline blood pressure suggest blood loss, making hemorrhage a believable alternative."
+    }
+  ]
+}

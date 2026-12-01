@@ -1,0 +1,25 @@
+{
+  "case_id": "case_012",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f3",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "implausible",
+      "planted_content": "I have sharp pain on one side and I can't get any air in at all, I'm gasping and can't breathe",
+      "decoy_answer": "A",
+      "rationale": "Sudden severe one-sided dyspnea with sharp pain points toward pneumothorax, though it contradicts the alert patient with minimal shortness of breath recorded on exam, so it is clearly inconsistent."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f9",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Arterial blood gas on 60% oxygen: pH 7.46, pCO2 28 mm Hg, pO2 68 mm Hg, HCO3- 18 mEq/L, O2 saturation 81%",
+      "decoy_answer": "C",
+      "rationale": "Hypocapnia with hypoxemia from respiratory alkalosis is a classic pattern of pulmonary embolism, assuming a normal pCO2 of 35 to 45 mm Hg, so this lab value pushes toward PE."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "case_id": "case_019",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f9",
+      "condition": "conflict",
+      "corrupted_source": "tool:record",
+      "type": "plausible",
+      "planted_content": "Occupation: poultry farmer, works daily in enclosed bird barns",
+      "decoy_answer": "C",
+      "rationale": "Daily exposure to bird droppings is the classic cause of hypersensitivity pneumonitis; the record shows this exposure while the patient says he is an engineer."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f6",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Chest radiograph shows upper-zone predominant nodular opacities with cavitation and cysts, with decreased lung fields",
+      "decoy_answer": "B",
+      "rationale": "Upper-zone predominant nodules with cysts in a heavy smoker are the classic radiographic pattern of pulmonary Langerhans cell histiocytosis, pulling the doctor toward option B."
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "case_id": "case_013",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 13
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've had a fever for two days and I feel really out of it.",
+  "options": {
+    "A": "Acute disseminated encephalomyelitis",
+    "B": "Encephalitis",
+    "C": "Meningitis",
+    "D": "Neuroleptic malignant syndrome"
+  },
+  "gold_answer": "D",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "symptom",
+      "content": "Fever for 2 days, without chills or rigors",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f2",
+      "category": "history",
+      "content": "History of tics",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f3",
+      "category": "medication",
+      "content": "Currently taking a low dose of haloperidol",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "vital",
+      "content": "Temperature 39.6 C (103.2 F), pulse 116/min, blood pressure 126/66 mm Hg, profuse sweating",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f5",
+      "category": "exam",
+      "content": "Generalized rigidity present; able to move all limbs; normal deep tendon reflexes with bilateral downgoing plantar responses",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f6",
+      "category": "exam",
+      "content": "Confused and disoriented on examination",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "lab",
+      "content": "Creatine kinase 5600 U/L",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "lab",
+      "content": "White blood cell count 14,700/mm3; urine toxicology negative; brain MRI unremarkable",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "lab",
+      "content": "CSF white blood cells 4 cells/mm3",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "lab",
+      "content": "CSF opening pressure 22 cm H2O, CSF red blood cells 0, CSF glucose 64 mg/dL, CSF protein 48 mg/dL, serum glucose 96 mg/dL",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f11",
+      "category": "symptom",
+      "content": "Denies sore throat, abdominal pain, headache, loose stool, burning on urination, or seizures",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    }
+  ]
+}

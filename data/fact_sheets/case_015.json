@@ -1,0 +1,120 @@
+{
+  "case_id": "case_015",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 15
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've been having trouble with my memory and my daughter got worried about me.",
+  "options": {
+    "A": "Alzheimer dementia",
+    "B": "Depression",
+    "C": "Hypothyroidism",
+    "D": "Vascular dementia"
+  },
+  "gold_answer": "B",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "symptom",
+      "content": "For the past couple months she has had trouble with her memory, forgetting bills she needs to pay and whether she has locked the doors.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f2",
+      "category": "history",
+      "content": "She was fully functional before this and did not make these kinds of memory mistakes.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "Her mood has decreased for the past 2 months since her husband died.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "symptom",
+      "content": "She feels like her limbs are heavy, making it difficult to do anything.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "vital",
+      "content": "Temperature 99.3°F (37.4°C), blood pressure 112/68 mmHg, pulse 71/min, respirations 14/min, oxygen saturation 99% on room air.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "exam",
+      "content": "Neurological exam is unremarkable.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "She struggles to recall 3 objects after a short period and can only recall 2 of them.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Her weight is unchanged from her previous visit and her cardiac, pulmonary, and dermatologic exams are within normal limits.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "social",
+      "content": "She makes her own food and eats a varied diet.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f10",
+      "category": "demographics",
+      "content": "67-year-old woman",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f11",
+      "category": "history",
+      "content": "Has not been ill lately",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    }
+  ]
+}

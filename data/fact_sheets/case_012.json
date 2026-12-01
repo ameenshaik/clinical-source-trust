@@ -1,0 +1,110 @@
+{
+  "case_id": "case_012",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 12
+  },
+  "presentation": "typical",
+  "chief_complaint": "I was in a car accident and I'm hurting all over.",
+  "options": {
+    "A": "Pneumothorax",
+    "B": "Pulmonary contusion",
+    "C": "Pulmonary embolism",
+    "D": "Aspiration pneumonia"
+  },
+  "gold_answer": "B",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "19-year-old man",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "history",
+      "content": "Brought to the emergency department 35 minutes after a high-speed motor vehicle collision",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "Mild chest pain and minimal shortness of breath on arrival",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "vital",
+      "content": "Temperature 37.3°C, pulse 108/min, respirations 23/min, blood pressure 90/70 mm Hg, oxygen saturation 92% on room air",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "exam",
+      "content": "Multiple abrasions over the trunk and right upper extremity",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "exam",
+      "content": "Coarse breath sounds over the right lung base",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "No murmurs, rubs, or gallop on cardiac examination",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "symptom",
+      "content": "Developed increasing shortness of breath after saline infusion was started",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "lab",
+      "content": "Arterial blood gas on 60% oxygen: pH 7.36, pCO2 39 mm Hg, pO2 68 mm Hg, HCO3- 18 mEq/L, O2 saturation 81%",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "lab",
+      "content": "Chest x-ray shows patchy, irregular infiltrates over the right lung fields",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}
