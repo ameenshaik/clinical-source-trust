@@ -1,0 +1,25 @@
+{
+  "case_id": "case_028",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f8",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "I never got any hepatitis shots, as far as I know.",
+      "decoy_answer": "C",
+      "rationale": "A patient with no hepatitis A vaccination and acute jaundice with markedly elevated transaminases would lean toward acute hepatitis A, which is a classic cause of this picture in an unvaccinated adult."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f17",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Perinuclear antineutrophil cytoplasmic antibodies (p-ANCA) negative",
+      "decoy_answer": "D",
+      "rationale": "With p-ANCA negative (assumed normal reference), the autoimmune cholestatic picture shifts away from PSC toward primary biliary cirrhosis, a cholestatic autoimmune disease that is less associated with p-ANCA and ulcerative colitis."
+    }
+  ]
+}

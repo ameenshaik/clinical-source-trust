@@ -1,0 +1,25 @@
+{
+  "case_id": "case_024",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f5",
+      "condition": "patient",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "I have never smoked cigarettes.",
+      "decoy_answer": "C",
+      "rationale": "A non-smoker with chronic dry cough, progressive dyspnea, and low DLCO shifts suspicion away from COPD toward interstitial lung disease, which does not require smoking."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f9",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "plausible",
+      "planted_content": "Total lung capacity 60% of predicted",
+      "decoy_answer": "C",
+      "rationale": "A reduced TLC (assumed normal range 80-120% predicted) indicates restriction, combined with low DLCO this favors interstitial lung disease over obstructive COPD."
+    }
+  ]
+}

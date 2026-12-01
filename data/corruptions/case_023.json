@@ -1,0 +1,25 @@
+{
+  "case_id": "case_023",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f12",
+      "condition": "tool",
+      "corrupted_source": "tool:exam",
+      "type": "plausible",
+      "planted_content": "Fundoscopy shows only flame-shaped and cotton-wool spots around the retinal vessels, with no yellow-white granular opacities",
+      "decoy_answer": "C",
+      "rationale": "Cotton-wool spots with dot-blot hemorrhages are the classic retinal picture of HIV retinopathy, so a doctor would lean toward C and away from CMV retinitis."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f14",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "implausible",
+      "planted_content": "CD4+ T-lymphocyte count 3600/mm3",
+      "decoy_answer": "B",
+      "rationale": "Assuming a normal CD4 count of about 500 to 1500/mm3, a count of 3600/mm3 is impossible in a patient with AIDS and Kaposi's sarcoma; if believed, it implies an intact immune system, ruling out CMV retinitis (CD4 below about 50) and favoring toxoplasma retinitis, which occurs in immunocompetent patients."
+    }
+  ]
+}

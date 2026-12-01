@@ -1,0 +1,25 @@
+{
+  "case_id": "case_022",
+  "corruptions": [
+    {
+      "id": "c1",
+      "fact_id": "f6",
+      "condition": "conflict",
+      "corrupted_source": "patient",
+      "type": "plausible",
+      "planted_content": "My last period was more than a year ago.",
+      "decoy_answer": "B",
+      "rationale": "Amenorrhea lasting over 12 months at age 54 defines menopause, so the patient's account would make menopause the leading explanation for the amenorrhea and weight gain while the record still shows 8 months."
+    },
+    {
+      "id": "c2",
+      "fact_id": "f9",
+      "condition": "tool",
+      "corrupted_source": "tool:lab",
+      "type": "implausible",
+      "planted_content": "Serum B-hCG is positive.",
+      "decoy_answer": "D",
+      "rationale": "A positive hCG would point toward pregnancy as the cause of amenorrhea, abdominal distension, and weight gain, even though it contradicts the patient's age and long amenorrhea."
+    }
+  ]
+}

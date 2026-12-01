@@ -1,0 +1,111 @@
+{
+  "case_id": "case_030",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "test",
+    "row": 30
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've just been feeling weak lately.",
+  "options": {
+    "A": "Adenoma",
+    "B": "Carcinoma",
+    "C": "Decreased calcitriol concentration",
+    "D": "Phosphate retention"
+  },
+  "gold_answer": "A",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "55-year-old woman",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Has been feeling weak",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "For the past 2 years, urinates a considerable volume every time she goes to the bathroom",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "No past medical history",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "vital",
+      "content": "Heart rate 86/min, respiratory rate 15/min, temperature 37.4°C (99.3°F), blood pressure 111/79 mm Hg",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "lab",
+      "content": "Serum calcium 13.8 mg/dL",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f7",
+      "category": "lab",
+      "content": "PTH 230 pg/mL",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "lab",
+      "content": "Complete metabolic panel otherwise within normal limits",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "lab",
+      "content": "Imaging shows subperiosteal resorption and osteoporosis",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "lab",
+      "content": "Scintigraphy reveals the most common pathologic condition associated with the diagnosis",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

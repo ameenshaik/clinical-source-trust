@@ -1,0 +1,120 @@
+{
+  "case_id": "case_033",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 33
+  },
+  "presentation": "typical",
+  "chief_complaint": "I have terrible chest pain that came on suddenly and seems to move around.",
+  "options": {
+    "A": "Pulmonary embolism",
+    "B": "Aortic dissection",
+    "C": "Spontaneous pneumothorax",
+    "D": "Papillary muscle rupture"
+  },
+  "gold_answer": "B",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "55-year-old man",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Sudden onset of severe chest pain that moves around the front of the chest, starting about 30 minutes before arrival",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "Shortness of breath and sweating while at rest",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "Hypertension, hypercholesterolemia, and type 2 diabetes mellitus",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "medication",
+      "content": "Takes atorvastatin, hydrochlorothiazide, lisinopril, and metformin",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "social",
+      "content": "Has smoked one pack of cigarettes daily for 25 years",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "vital",
+      "content": "Pulse 110/min, respirations 20/min, blood pressure 150/85 mm Hg, oxygen saturation 98% on room air; in severe distress",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Grade 3/6 high-pitched, blowing diastolic murmur heard best over the right sternal border",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Lungs are clear to auscultation",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "Femoral pulses are decreased bilaterally",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f11",
+      "category": "lab",
+      "content": "ECG shows sinus tachycardia and left ventricular hypertrophy",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    }
+  ]
+}

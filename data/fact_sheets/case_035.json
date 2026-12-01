@@ -1,0 +1,156 @@
+{
+  "case_id": "case_035",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 35
+  },
+  "presentation": "typical",
+  "chief_complaint": "Something has been off with my balance for a while now.",
+  "options": {
+    "A": "Ataxia-telangiectasia",
+    "B": "Charcot-Marie-Tooth disease",
+    "C": "Friedreich’s ataxia",
+    "D": "Myotonic dystrophy"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "12-year-old boy",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Progressive clumsiness and difficulty walking, walks like a drunken man, and has had frequent falls",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "history",
+      "content": "Born at term and reached normal developmental milestones",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "Elder brother had the same symptoms",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "history",
+      "content": "Vaccination profile is up to date",
+      "sources": [
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "symptom",
+      "content": "Denies fever, chills, nausea, vomiting, chest pain, and shortness of breath",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "social",
+      "content": "No history of alcohol use or illicit drug use",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Higher mental functions are normal, extraocular movements are normal, and muscle tone and strength in all four limbs are normal",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Speech is mildly dysarthric",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "Ankle reflexes are absent bilaterally with positive Babinski signs",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f11",
+      "category": "exam",
+      "content": "Vibration and proprioception are absent bilaterally",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f12",
+      "category": "exam",
+      "content": "Stands with eyes closed and feet together, sways from side to side and cannot stand still",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f13",
+      "category": "lab",
+      "content": "X-ray shows mild scoliosis",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f14",
+      "category": "lab",
+      "content": "ECG shows widespread T-wave inversions",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f15",
+      "category": "lab",
+      "content": "Fasting blood glucose is 143 mg/dL",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    }
+  ]
+}

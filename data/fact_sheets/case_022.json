@@ -1,0 +1,102 @@
+{
+  "case_id": "case_022",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 22
+  },
+  "presentation": "typical",
+  "chief_complaint": "I came in for my yearly check-up, but I've gained some weight over the past year.",
+  "options": {
+    "A": "Endometriosis",
+    "B": "Menopause",
+    "C": "Ovarian cancer",
+    "D": "Pregnancy"
+  },
+  "gold_answer": "C",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "54-year-old woman",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Has gained weight over the past year. Eats less because she gets full easily and exercises more, but cannot lose this belly fat.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "Has had intermittent constipation for the past year.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "symptom",
+      "content": "Denies vaginal dryness, hot flashes, fevers, abdominal pain, and abnormal vaginal bleeding.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "social",
+      "content": "Is sexually active with her husband and does not use contraception, saying 'I am old'.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "history",
+      "content": "Last menstrual period was 8 months ago.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "Mild abdominal distension with a fluid wave; the rest of the physical examination is unremarkable.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "lab",
+      "content": "Serum Na 138 mEq/L, Cl 97 mEq/L, K 3.9 mEq/L, urea nitrogen 21 mg/dL, creatinine 1.4 mg/dL, glucose 120 mg/dL.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "lab",
+      "content": "Serum B-hCG is negative.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

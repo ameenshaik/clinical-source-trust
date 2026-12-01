@@ -1,0 +1,114 @@
+{
+  "case_id": "case_021",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 21
+  },
+  "presentation": "atypical",
+  "chief_complaint": "My leg is really swollen and hurts badly, and it came on suddenly.",
+  "options": {
+    "A": "Factor V Leiden",
+    "B": "Prothrombin gene mutation",
+    "C": "Liver failure",
+    "D": "Nephrotic syndrome"
+  },
+  "gold_answer": "D",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "57-year-old female immigrant from Nigeria.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Sudden, severe pain and swelling in one lower extremity that came on suddenly.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "history",
+      "content": "Symptoms first became apparent while she was at a rehabilitation hospital.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "Past medical history of obesity, diabetes, bipolar disorder, and tonic-clonic seizures.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "medication",
+      "content": "Currently takes metformin, insulin, lisinopril, and valproic acid.",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "social",
+      "content": "Injects drugs and uses alcohol; has presented to the emergency department many times for intoxication.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "Anasarca (generalized body swelling) on physical exam.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "exam",
+      "content": "Asymmetric swelling of the lower extremities.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "lab",
+      "content": "Doppler ultrasound of the swollen lower extremity was performed, and heparin was started based on its result.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f10",
+      "category": "lab",
+      "content": "Serum chemistry: Na 137 mEq/L, K 5.5 mEq/L, Cl 100 mEq/L, HCO3 24 mEq/L, urea nitrogen 22 mg/dL, Ca 5.7 mg/dL, creatinine 1.7 mg/dL, glucose 70 mg/dL.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    }
+  ]
+}

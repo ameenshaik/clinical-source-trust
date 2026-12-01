@@ -1,0 +1,147 @@
+{
+  "case_id": "case_031",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 31
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've been noticing blood in my stool for about two months now.",
+  "options": {
+    "A": "Colorectal carcinoma",
+    "B": "Diverticulosis",
+    "C": "Hemorrhoids",
+    "D": "Pseudomembranous colitis\n\""
+  },
+  "gold_answer": "B",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "70-year-old man",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Blood in his stool for 8 weeks, and occasionally blood on the toilet paper since then.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "history",
+      "content": "Treated with amoxicillin two months ago for an episode of bronchitis.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "Intermittent constipation for the past 5 years.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "history",
+      "content": "Six months ago had severe left lower quadrant pain and fever that resolved with antibiotic therapy.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f6",
+      "category": "history",
+      "content": "Colonoscopy 3 years ago showed no evidence of malignancy.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f7",
+      "category": "medication",
+      "content": "Takes levothyroxine for hypothyroidism.",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "social",
+      "content": "Smoked one pack of cigarettes daily for 45 years, quit 10 years ago.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f9",
+      "category": "social",
+      "content": "Drinks one glass of red wine every night.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "Appears pale, with pale conjunctivae. Cardiopulmonary examination shows no abnormalities.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f11",
+      "category": "vital",
+      "content": "Temperature 36 C, pulse 85/min, blood pressure 135/80 mm Hg, height 180 cm, weight 98 kg, BMI 32.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f12",
+      "category": "exam",
+      "content": "Abdomen soft and nontender with no organomegaly. Digital rectal examination shows no masses.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f13",
+      "category": "lab",
+      "content": "Stool test for occult blood is positive.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f14",
+      "category": "lab",
+      "content": "Hemoglobin 11 g/dL, mean corpuscular volume 76 μm3, red cell distribution width 17% (normal 13-15), leukocyte count 5,000/mm3.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

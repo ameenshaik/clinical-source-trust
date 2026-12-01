@@ -1,0 +1,110 @@
+{
+  "case_id": "case_024",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 24
+  },
+  "presentation": "typical",
+  "chief_complaint": "I've had a dry cough and I'm getting more and more short of breath for about two months.",
+  "options": {
+    "A": "Bronchiectasis",
+    "B": "Hypersensitivity pneumonitis",
+    "C": "Interstitial lung disease",
+    "D": "Chronic obstructive pulmonary disease"
+  },
+  "gold_answer": "D",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "64-year-old female",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Dry cough and progressively worsening shortness of breath for the past 2 months",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "symptom",
+      "content": "No fever, chills, or night sweats",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "history",
+      "content": "Previously healthy",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "social",
+      "content": "Has smoked one pack of cigarettes daily for the past 45 years",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f6",
+      "category": "exam",
+      "content": "Appears thin",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "exam",
+      "content": "Prolonged expiratory phase with end-expiratory wheezing on lung examination",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f8",
+      "category": "lab",
+      "content": "Spirometry: FEV1:FVC ratio below 70% predicted and decreased FEV1",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "lab",
+      "content": "Total lung capacity 125% of predicted",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "lab",
+      "content": "Diffusion capacity of the lung (DLCO) decreased",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    }
+  ]
+}

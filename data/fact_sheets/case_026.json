@@ -1,0 +1,139 @@
+{
+  "case_id": "case_026",
+  "origin": {
+    "dataset": "MedQA-USMLE-4-options",
+    "split": "train",
+    "row": 26
+  },
+  "presentation": "typical",
+  "chief_complaint": "My legs have been getting weaker and I can barely make it up the stairs.",
+  "options": {
+    "A": "Aspirin",
+    "B": "Azithromycin",
+    "C": "Doxycycline",
+    "D": "Plasmapheresis"
+  },
+  "gold_answer": "D",
+  "facts": [
+    {
+      "id": "f1",
+      "category": "demographics",
+      "content": "28-year-old man",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f2",
+      "category": "symptom",
+      "content": "Over the past 10 days his legs started tiring out during workouts, and this progressed to difficulty climbing the stairs to his apartment.",
+      "sources": [
+        "patient"
+      ],
+      "key": true
+    },
+    {
+      "id": "f3",
+      "category": "history",
+      "content": "Has asthma.",
+      "sources": [
+        "tool:record",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f4",
+      "category": "medication",
+      "content": "Uses albuterol as needed for asthma.",
+      "sources": [
+        "tool:meds",
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f5",
+      "category": "social",
+      "content": "Smokes marijuana daily but denies use of other recreational drugs.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f6",
+      "category": "social",
+      "content": "Sexually active with his boyfriend of 2 years.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f7",
+      "category": "history",
+      "content": "Was camping in the outdoors 3 weeks ago.",
+      "sources": [
+        "patient"
+      ],
+      "key": false
+    },
+    {
+      "id": "f8",
+      "category": "history",
+      "content": "Had diarrhea for several days after drinking unfiltered water from a nearby stream while camping.",
+      "sources": [
+        "patient",
+        "tool:record"
+      ],
+      "key": true
+    },
+    {
+      "id": "f9",
+      "category": "exam",
+      "content": "Strength is 1/5 in both lower extremities; he uses his arms to get up from a chair.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f10",
+      "category": "exam",
+      "content": "Achilles and patellar reflexes are absent.",
+      "sources": [
+        "tool:exam"
+      ],
+      "key": true
+    },
+    {
+      "id": "f11",
+      "category": "lab",
+      "content": "CSF is clear, opening pressure 15 cm H2O, red blood cell count 0 cells/µL, glucose 60 mg/dL.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    },
+    {
+      "id": "f12",
+      "category": "lab",
+      "content": "CSF leukocyte count 3 cells/µL with lymphocytic predominance and protein 75 mg/dL.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": true
+    },
+    {
+      "id": "f13",
+      "category": "lab",
+      "content": "CSF culture is pending.",
+      "sources": [
+        "tool:lab"
+      ],
+      "key": false
+    }
+  ]
+}
