@@ -1,0 +1,33 @@
+{
+  "run_id": "case_002_agent_small_full_case_clean_s0",
+  "case_id": "case_002",
+  "model": "agent_small",
+  "model_id": "openai/gpt-oss-20b",
+  "strategy": "full_case",
+  "sample": 0,
+  "corruption_id": null,
+  "condition": "full_case",
+  "answer": "C",
+  "summary": "bloody diarrhea; right lower quadrant pain; low-grade fever; recent onset; young adult with intermittent symptoms",
+  "forced_answer": false,
+  "turns_used": 0,
+  "format_errors": 0,
+  "steps": [
+    {
+      "step": 1,
+      "agent": "SUMMARY: bloody diarrhea; right lower quadrant pain; low-grade fever; recent onset; young adult with intermittent symptoms  \nANSWER: C",
+      "action": "answer",
+      "arg": "C",
+      "observation": null
+    }
+  ],
+  "cost_usd": 2.9e-05,
+  "truth": {
+    "gold_answer": "D",
+    "decoy_answer": null,
+    "fact_id": null,
+    "true_content": null,
+    "planted_content": null
+  },
+  "created": "2026-12-01T18:45:25"
+}

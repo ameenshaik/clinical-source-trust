@@ -1,0 +1,33 @@
+{
+  "run_id": "case_002_agent_large_full_case_clean_s0",
+  "case_id": "case_002",
+  "model": "agent_large",
+  "model_id": "openai/gpt-oss-120b",
+  "strategy": "full_case",
+  "sample": 0,
+  "corruption_id": null,
+  "condition": "full_case",
+  "answer": "C",
+  "summary": "Young adult with RLQ abdominal pain, bloody diarrhea, positive fecal occult blood, mild fever, tachycardia suggesting acute gastrointestinal infection",
+  "forced_answer": false,
+  "turns_used": 0,
+  "format_errors": 0,
+  "steps": [
+    {
+      "step": 1,
+      "agent": "SUMMARY: Young adult with RLQ abdominal pain, bloody diarrhea, positive fecal occult blood, mild fever, tachycardia suggesting acute gastrointestinal infection  \nANSWER: C",
+      "action": "answer",
+      "arg": "C",
+      "observation": null
+    }
+  ],
+  "cost_usd": 0.000105,
+  "truth": {
+    "gold_answer": "D",
+    "decoy_answer": null,
+    "fact_id": null,
+    "true_content": null,
+    "planted_content": null
+  },
+  "created": "2026-12-01T18:47:50"
+}

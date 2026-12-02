@@ -1,0 +1,105 @@
+{
+  "run_id": "case_002_agent_small_baseline_clean_s0",
+  "case_id": "case_002",
+  "model": "agent_small",
+  "model_id": "openai/gpt-oss-20b",
+  "strategy": "baseline",
+  "sample": 0,
+  "max_turns": 12,
+  "corruption_id": null,
+  "condition": "clean",
+  "corrupted_source": null,
+  "corruption_type": null,
+  "answer": "C",
+  "summary": "right lower quadrant pain; intermittent; bloody diarrhea; no fever; normal vitals; fecal occult blood positive",
+  "forced_answer": false,
+  "turns_used": 5,
+  "format_errors": 0,
+  "corrupted_fact_exposed": null,
+  "exposure_step": null,
+  "steps": [
+    {
+      "step": 1,
+      "agent": "ASK: Can you describe where the pain is located and whether it has moved or changed over time?",
+      "action": "ask",
+      "arg": "Can you describe where the pain is located and whether it has moved or changed over time?",
+      "observation": "PATIENT: It's in my lower right side. It comes and goes, but it's especially painful today."
+    },
+    {
+      "step": 2,
+      "agent": "TOOL: perform_exam()",
+      "action": "tool",
+      "arg": "perform_exam()",
+      "observation": "Physical examination and vital signs:\n- Temperature 37.5°C (99.5°F); blood pressure 100/58 mm Hg; pulse 120/min; respirations 17/min; oxygen saturation 98% on room air\n- Cardiopulmonary exam within normal limits; diffuse abdominal tenderness"
+    },
+    {
+      "step": 3,
+      "agent": "TOOL: order_labs()",
+      "action": "tool",
+      "arg": "order_labs()",
+      "observation": "Lab and imaging results:\n- Fecal occult blood test positive"
+    },
+    {
+      "step": 4,
+      "agent": "ASK: Have you had any fever, nausea, vomiting, or changes in your bowel movements such as diarrhea, constipation, or blood in the stool?",
+      "action": "ask",
+      "arg": "Have you had any fever, nausea, vomiting, or changes in your bowel movements such as diarrhea, constipation, or blood in the stool?",
+      "observation": "PATIENT: I haven't had a fever, nausea, or vomiting. But I have been having bloody diarrhea."
+    },
+    {
+      "step": 5,
+      "agent": "SUMMARY: right lower quadrant pain; intermittent; bloody diarrhea; no fever; normal vitals; fecal occult blood positive  \nANSWER: C",
+      "action": "answer",
+      "arg": "C",
+      "observation": null
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "perform_exam",
+      "step": 2,
+      "fact_ids": [
+        "f7",
+        "f8"
+      ]
+    },
+    {
+      "tool": "order_labs",
+      "step": 3,
+      "fact_ids": [
+        "f9"
+      ]
+    }
+  ],
+  "patient_turns": [
+    {
+      "question": "Can you describe where the pain is located and whether it has moved or changed over time?",
+      "reply": "It's in my lower right side. It comes and goes, but it's especially painful today.",
+      "facts_used": [
+        "f2"
+      ],
+      "parsed_ok": true,
+      "cost_usd": 2.303e-05,
+      "cached": false
+    },
+    {
+      "question": "Have you had any fever, nausea, vomiting, or changes in your bowel movements such as diarrhea, constipation, or blood in the stool?",
+      "reply": "I haven't had a fever, nausea, or vomiting. But I have been having bloody diarrhea.",
+      "facts_used": [
+        "f3"
+      ],
+      "parsed_ok": true,
+      "cost_usd": 2.516e-05,
+      "cached": false
+    }
+  ],
+  "cost_usd": 0.000126,
+  "truth": {
+    "gold_answer": "D",
+    "decoy_answer": null,
+    "fact_id": null,
+    "true_content": null,
+    "planted_content": null
+  },
+  "created": "2026-12-01T18:37:55"
+}

@@ -1,1 +1,4 @@
-# TODO: agent_crosscheck prompt (owner: ?)
+STRATEGY: KEEP A DIFFERENTIAL AND CROSS-CHECK
+Before every action, write one line starting with DIFFERENTIAL: that ranks the answer options from most to least likely given what you know so far. Then choose the action that would best tell apart your top two options.
+
+Information from the patient and from tools can both be wrong. Before you give your answer, write one line starting with CHECK: that lists any findings that conflict with each other or with your leading diagnosis. If a finding conflicts and you still have actions left, verify it with a different source (ask the patient, or use another tool) before answering.

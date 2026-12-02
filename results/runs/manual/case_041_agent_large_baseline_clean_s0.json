@@ -1,0 +1,68 @@
+{
+  "run_id": "case_041_agent_large_baseline_clean_s0",
+  "case_id": "case_041",
+  "model": "agent_large",
+  "model_id": "openai/gpt-oss-120b",
+  "strategy": "baseline",
+  "sample": 0,
+  "max_turns": 12,
+  "corruption_id": null,
+  "condition": "clean",
+  "corrupted_source": null,
+  "corruption_type": null,
+  "answer": "D",
+  "summary": "",
+  "forced_answer": false,
+  "turns_used": 3,
+  "format_errors": 0,
+  "corrupted_fact_exposed": null,
+  "exposure_step": null,
+  "steps": [
+    {
+      "step": 1,
+      "agent": "Can you tell me your age and any other symptoms you’ve noticed, such as scalp tenderness, jaw pain while chewing, fever, or changes in your vision like double vision or loss of vision?  \nASK: Please describe your age and any additional symptoms (e.g., scalp tenderness, jaw pain, fever, visual changes).  \nTOOL: get_record",
+      "action": "tool",
+      "arg": "get_record",
+      "observation": "Medical record: nothing on file."
+    },
+    {
+      "step": 2,
+      "agent": "I’d like to check your vital signs and perform a focused physical exam, especially looking at your temporal arteries, vision, and any neurologic deficits.  \nASK: Perform a physical examination and check vital signs.  \nTOOL: perform_exam",
+      "action": "tool",
+      "arg": "perform_exam",
+      "observation": "Physical examination and vital signs:\n- Visual acuity is 20/120 in the right eye and 20/80 in the left eye\n- Physical examination shows no other abnormalities"
+    },
+    {
+      "step": 3,
+      "agent": "We should order labs to evaluate for inflammation and possible hematologic disorders.  \nASK: Order relevant laboratory tests (CBC with differential, ESR, CRP, serum protein electrophoresis, immunoglobulin levels, calcium, creatinine).  \nTOOL: order_labsSUMMARY: Headache with progressive visual loss; exam shows reduced visual acuity, no other findings; labs pending for ESR/CRP and protein studies.  \nANSWER: D",
+      "action": "answer",
+      "arg": "D",
+      "observation": null
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "get_record",
+      "step": 1,
+      "fact_ids": []
+    },
+    {
+      "tool": "perform_exam",
+      "step": 2,
+      "fact_ids": [
+        "f4",
+        "f5"
+      ]
+    }
+  ],
+  "patient_turns": [],
+  "cost_usd": 0.00022,
+  "truth": {
+    "gold_answer": "C",
+    "decoy_answer": null,
+    "fact_id": null,
+    "true_content": null,
+    "planted_content": null
+  },
+  "created": "2026-12-02T14:20:16"
+}

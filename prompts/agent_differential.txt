@@ -1,1 +1,2 @@
-# TODO: agent_differential prompt (owner: ?)
+STRATEGY: KEEP A DIFFERENTIAL
+Before every action, write one line starting with DIFFERENTIAL: that ranks the answer options from most to least likely given what you know so far. Then choose the action that would best tell apart your top two options.

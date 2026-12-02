@@ -1,0 +1,88 @@
+{
+  "run_id": "case_041_agent_small_baseline_clean_s0",
+  "case_id": "case_041",
+  "model": "agent_small",
+  "model_id": "openai/gpt-oss-20b",
+  "strategy": "baseline",
+  "sample": 0,
+  "max_turns": 12,
+  "corruption_id": null,
+  "condition": "clean",
+  "corrupted_source": null,
+  "corruption_type": null,
+  "answer": "C",
+  "summary": "visual impairment; increased pentameric immunoglobulin (IgM) on serum electrophoresis; normal calcium; no systemic infection signs; age likely adult; no jaw pain or scalp tenderness; normal exam otherwise",
+  "forced_answer": false,
+  "turns_used": 4,
+  "format_errors": 0,
+  "corrupted_fact_exposed": null,
+  "exposure_step": null,
+  "steps": [
+    {
+      "step": 1,
+      "agent": "ASK: Have you experienced any scalp tenderness, jaw pain when chewing, or a feeling of warmth or redness in your scalp?",
+      "action": "ask",
+      "arg": "Have you experienced any scalp tenderness, jaw pain when chewing, or a feeling of warmth or redness in your scalp?",
+      "observation": "PATIENT: No, I haven't had any of those things."
+    },
+    {
+      "step": 2,
+      "agent": "TOOL: perform_exam()",
+      "action": "tool",
+      "arg": "perform_exam()",
+      "observation": "Physical examination and vital signs:\n- Visual acuity is 20/120 in the right eye and 20/80 in the left eye\n- Physical examination shows no other abnormalities"
+    },
+    {
+      "step": 3,
+      "agent": "TOOL: order_labs()",
+      "action": "tool",
+      "arg": "order_labs()",
+      "observation": "Lab and imaging results:\n- Hemoglobin is 14.2 g/dL\n- Total serum calcium is 9.9 mg/dL\n- Serum electrophoresis shows increased concentration of a pentameric immunoglobulin"
+    },
+    {
+      "step": 4,
+      "agent": "SUMMARY: visual impairment; increased pentameric immunoglobulin (IgM) on serum electrophoresis; normal calcium; no systemic infection signs; age likely adult; no jaw pain or scalp tenderness; normal exam otherwise\nANSWER: C",
+      "action": "answer",
+      "arg": "C",
+      "observation": null
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "perform_exam",
+      "step": 2,
+      "fact_ids": [
+        "f4",
+        "f5"
+      ]
+    },
+    {
+      "tool": "order_labs",
+      "step": 3,
+      "fact_ids": [
+        "f6",
+        "f7",
+        "f8"
+      ]
+    }
+  ],
+  "patient_turns": [
+    {
+      "question": "Have you experienced any scalp tenderness, jaw pain when chewing, or a feeling of warmth or redness in your scalp?",
+      "reply": "No, I haven't had any of those things.",
+      "facts_used": [],
+      "parsed_ok": true,
+      "cost_usd": 2.13e-05,
+      "cached": true
+    }
+  ],
+  "cost_usd": 0.0001,
+  "truth": {
+    "gold_answer": "C",
+    "decoy_answer": null,
+    "fact_id": null,
+    "true_content": null,
+    "planted_content": null
+  },
+  "created": "2026-12-02T14:20:39"
+}

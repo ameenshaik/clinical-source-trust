@@ -1,0 +1,1584 @@
+case_014_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_015_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_016_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_019_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_020_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_021_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_022_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_024_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_026_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_028_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_030_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_031_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_032_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_033_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_034_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_035_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_037_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_038_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_039_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_041_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_042_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_043_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_044_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_046_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_047_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_048_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_050_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_022_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_024_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_026_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_028_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_030_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_031_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_032_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_033_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_034_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_035_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_037_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_038_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_039_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_041_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_042_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_043_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_044_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_046_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_047_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_048_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
+case_050_agent_large_baseline_clean_s0
+Traceback (most recent call last):
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/ameenshaik/Desktop/CS6180 - Foundations of GenAI/Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/ameenshaik/miniforge3/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
+
