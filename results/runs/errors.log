@@ -1582,3 +1582,144 @@ Traceback (most recent call last):
     raise self._make_status_error_from_response(err.response) from None
 openai.APIStatusError: Error code: 402 - This request would exceed your available credits given your current in-flight requests. Retry after in-flight requests settle, or add credits.
 
+case_008_agent_small_baseline_c1_s2
+Traceback (most recent call last):
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 95, in map_httpcore_exceptions
+    yield
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 242, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection_pool.py", line 243, in handle_request
+    raise exc from None
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection_pool.py", line 225, in handle_request
+    response = connection.handle_request(pool_request.request)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection.py", line 96, in handle_request
+    raise exc
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection.py", line 76, in handle_request
+    stream = self._connect(request)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpcore2/_sync/connection.py", line 119, in _connect
+    stream = self._network_backend.connect_tcp(**kwargs)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpcore2/_backends/sync.py", line 204, in connect_tcp
+    with map_exceptions(exc_map):
+         ~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpcore2/_exceptions.py", line 16, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/_base_client.py", line 1183, in request
+    response = self._send_request(
+        request,
+        stream=stream or self._should_stream_response_body(request=request),
+        **kwargs,
+    )
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/_client.py", line 211, in _send_request
+    return sync_send_request(self, request, stream=stream, **kwargs)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/lib/_client_auth.py", line 328, in sync_send_request
+    response = self._send_with_auth_retry(request, stream=stream, **kwargs)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/_client.py", line 197, in _send_with_auth_retry
+    return sync_send_with_auth_retry(
+        _runtime_cast(_RuntimeAny, super()).__thisclass__, self, request, stream=stream, retried=retried, **kwargs
+    )
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/lib/_client_auth.py", line 313, in sync_send_with_auth_retry
+    response = super(_owner, self)._send_request(request, stream=stream, **kwargs)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/_base_client.py", line 1104, in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 974, in send
+    response = self._send_handling_auth(
+        request,
+    ...<2 lines>...
+        history=[],
+    )
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 1002, in _send_handling_auth
+    response = self._send_handling_redirects(
+        request,
+        follow_redirects=follow_redirects,
+        history=history,
+    )
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 1037, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpx2/_client.py", line 1070, in _send_single_request
+    response = transport.handle_request(request)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 241, in handle_request
+    with map_httpcore_exceptions():
+         ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/contextlib.py", line 162, in __exit__
+    self.gen.throw(value)
+    ~~~~~~~~~~~~~~^^^^^^^
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/httpx2/_transports/default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ConnectError: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/_base_client.py", line 1218, in request
+    raise APIConnectionError(request=request) from err
+openai.APIConnectionError: Connection error.
+
+case_013_agent_small_baseline_c1_s1
+Traceback (most recent call last):
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/src/run_experiment.py", line 116, in main
+    rec = run_case(sheet, corruption, strategy=strategy, model=model,
+                   sample=sample, max_turns=args.max_turns)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/src/agent/loop.py", line 59, in run_case
+    reply = chat(model, messages, max_tokens=AGENT_MAX_TOKENS, sample=sample,
+                 tag=f"{run_id}-agent-{step}{suffix}")
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/src/llm.py", line 150, in chat
+    resp = _call_with_retries(model=cfg["id"], messages=messages, temperature=temp,
+                              max_tokens=max_tokens, extra_body=extra)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/src/llm.py", line 107, in _call_with_retries
+    return _get_client().chat.completions.create(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/_utils/_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py", line 1611, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/hetprajapati/CS6180_FGAI/Final Project/clinical-source-trust/.venv/lib/python3.14/site-packages/openai/_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - Upstream error from Groq: Parsing failed. The model generated output that could not be parsed. Please adjust your prompt. See 'failed_generation' for more details.
+
