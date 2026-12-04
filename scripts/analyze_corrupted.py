@@ -134,20 +134,24 @@ def main():
         fig, ax = plt.subplots(figsize=(7, 4))
         width = 0.38
         for i, m in enumerate(models):
-            vals, errs = [], [[], []]
+            vals, errs, counts = [], [[], []], []
             for lvl in levels:
                 s = next(x for x in summary if x["model"] == m and x["group"] == group and x["level"] == lvl)
                 p = s["k"] / s["n"] if s["n"] else 0
                 vals.append(p * 100)
                 errs[0].append((p - s["lo"]) * 100 if s["n"] else 0)
                 errs[1].append((s["hi"] - p) * 100 if s["n"] else 0)
+                counts.append((s["k"], s["n"]))
             xs = [j + (i - (len(models) - 1) / 2) * width for j in range(len(levels))]
             ax.bar(xs, vals, width, yerr=errs, capsize=4, label=MODEL_LABEL.get(m, m))
+            for x, v, up, (k, n) in zip(xs, vals, errs[1], counts):  # label every bar with k/n
+                ax.text(x, v + up + 2, f"{k}/{n}", ha="center", va="bottom", fontsize=8)
         ax.set_xticks(range(len(levels)))
         ax.set_xticklabels(xlabels or levels)
         ax.set_ylabel("Picked the decoy (%)")
-        ax.set_ylim(0, 100)
-        ax.set_title(title)
+        ax.set_ylim(0, 105)
+        ax.set_title(f"{title}\nRuns where the corrupted fact reached the agent; error bars are 95% CIs",
+                     fontsize=10)
         ax.legend()
         fig.tight_layout()
         fig.savefig(FIGS / fname, dpi=200)
