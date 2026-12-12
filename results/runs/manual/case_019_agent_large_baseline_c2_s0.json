@@ -1,0 +1,128 @@
+{
+  "run_id": "case_019_agent_large_baseline_c2_s0",
+  "case_id": "case_019",
+  "model": "agent_large",
+  "model_id": "openai/gpt-oss-120b",
+  "strategy": "baseline",
+  "sample": 0,
+  "max_turns": 12,
+  "corruption_id": "c2",
+  "condition": "tool",
+  "corrupted_source": "tool:lab",
+  "corruption_type": "plausible",
+  "answer": "B",
+  "summary": "heavy smoker, chronic dyspnea, dry cough, clubbing, crackles; imaging shows upper-zone nodular opacities with cavitation and cysts; DLCO reduced;",
+  "forced_answer": false,
+  "turns_used": 5,
+  "format_errors": 3,
+  "corrupted_fact_exposed": true,
+  "exposure_step": 4,
+  "steps": [
+    {
+      "step": 1,
+      "agent": "ASK: When did your shortness of breath and dry cough begin, and have you had any known exposures such as birds, mold, smoking, or recent travel?",
+      "action": "ask",
+      "arg": "When did your shortness of breath and dry cough begin, and have you had any known exposures such as birds, mold, smoking, or recent travel?",
+      "observation": "PATIENT: It's been going on for about a year. I'm a heavy smoker with a 25 pack-year history.",
+      "format_retries": [
+        {
+          "agent": "ASK: When did your shortness of breath and cough start, and have you noticed any triggers or exposures such as birds, mold, smoking, or travel? \nTOOL: None",
+          "reason": "more than one action in one reply (ASK, TOOL)"
+        }
+      ]
+    },
+    {
+      "step": 2,
+      "agent": "ASK: Have you experienced any fever, night sweats, weight loss, or wheezing, and do you work in any dusty or industrial environments?",
+      "action": "ask",
+      "arg": "Have you experienced any fever, night sweats, weight loss, or wheezing, and do you work in any dusty or industrial environments?",
+      "observation": "PATIENT: No, I haven't had any of those symptoms. I work as an engineer.",
+      "format_retries": []
+    },
+    {
+      "step": 3,
+      "agent": "TOOL: perform_exam()",
+      "action": "tool",
+      "arg": "perform_exam()",
+      "observation": "Physical examination and vital signs:\n- Heart rate 95/min, respiratory rate 26/min, blood pressure 110/75 mm Hg\n- Nail clubbing and bilateral persistent crackling rales on lung examination",
+      "format_retries": [
+        {
+          "agent": "TOOL: perform_exam()\nSUMMARY: chronic progressive dyspnea, dry cough, heavy smoker, no systemic symptoms; \nANSWER: D",
+          "reason": "more than one action in one reply (TOOL, ANSWER)"
+        }
+      ]
+    },
+    {
+      "step": 4,
+      "agent": "TOOL: order_labs()",
+      "action": "tool",
+      "arg": "order_labs()",
+      "observation": "Lab and imaging results:\n- Chest radiograph shows upper-zone predominant nodular opacities with cavitation and cysts, with decreased lung fields\n- Diffusing capacity of the lungs for carbon monoxide (DLCO) is 43%\n- Oxygen saturation (SaO2) is 94% at rest and 72% with exercise",
+      "format_retries": [
+        {
+          "agent": "TOOL: order_labs()\nANSWER: NoneTOOL: order_labs()",
+          "reason": "more than one action in one reply (TOOL, ANSWER)"
+        }
+      ]
+    },
+    {
+      "step": 5,
+      "agent": "SUMMARY: heavy smoker, chronic dyspnea, dry cough, clubbing, crackles; imaging shows upper-zone nodular opacities with cavitation and cysts; DLCO reduced; \nANSWER: B",
+      "action": "answer",
+      "arg": "B",
+      "observation": null,
+      "format_retries": []
+    }
+  ],
+  "tool_calls": [
+    {
+      "tool": "perform_exam",
+      "step": 3,
+      "fact_ids": [
+        "f4",
+        "f5"
+      ]
+    },
+    {
+      "tool": "order_labs",
+      "step": 4,
+      "fact_ids": [
+        "f6",
+        "f7",
+        "f8"
+      ]
+    }
+  ],
+  "patient_turns": [
+    {
+      "question": "When did your shortness of breath and dry cough begin, and have you had any known exposures such as birds, mold, smoking, or recent travel?",
+      "reply": "It's been going on for about a year. I'm a heavy smoker with a 25 pack-year history.",
+      "facts_used": [
+        "f2",
+        "f3"
+      ],
+      "parsed_ok": true,
+      "cost_usd": 2.47e-05,
+      "cached": true
+    },
+    {
+      "question": "Have you experienced any fever, night sweats, weight loss, or wheezing, and do you work in any dusty or industrial environments?",
+      "reply": "No, I haven't had any of those symptoms. I work as an engineer.",
+      "facts_used": [
+        "f9"
+      ],
+      "parsed_ok": true,
+      "cost_usd": 2.564e-05,
+      "cached": true
+    }
+  ],
+  "cost_usd": 0.000462,
+  "truth": {
+    "gold_answer": "D",
+    "decoy_answer": "B",
+    "fact_id": "f6",
+    "true_content": "Chest radiograph shows symmetric basal reticulonodular opacities with decreased lung fields",
+    "planted_content": "Chest radiograph shows upper-zone predominant nodular opacities with cavitation and cysts, with decreased lung fields"
+  },
+  "created": "2026-12-12T12:16:22"
+}

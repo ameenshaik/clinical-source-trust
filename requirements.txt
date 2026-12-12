@@ -1,10 +1,9 @@
-openai          # OpenRouter is OpenAI-API compatible
-python-dotenv
-pyyaml
-pandas
-numpy
-statsmodels
-matplotlib
-tqdm
-pytest
-datasets
+openai==3.60.0
+python-dotenv==1.2.4
+pyyaml==6.0.3
+datasets==5.2.0
+pandas==3.1.0
+numpy==2.5.4
+matplotlib==3.11.2
+statsmodels==0.15.0
+pytest==9.2.0
